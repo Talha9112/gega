@@ -1,0 +1,1847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEGA Masonry & Construction LLC | GAF Certified Roofing Contractor Connecticut</title>
+<meta name="description" content="GEGA Masonry & Construction LLC — GAF Certified, A+ BBB roofing contractor in Connecticut. Roof repair, replacement, storm damage, masonry & chimney repair. 24/7 emergency. Call 475-295-0611.">
+<meta name="keywords" content="roofing contractor Connecticut, roof repair CT, roof replacement Connecticut, emergency roofing CT, storm damage roof repair, masonry contractor CT, chimney repair Connecticut, GAF certified roofing contractor CT">
+<meta name="geo.region" content="US-CT">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"GEGA Masonry & Construction LLC","telephone":"475-295-0611","address":{"@type":"PostalAddress","addressRegion":"CT","addressCountry":"US"},"areaServed":"Connecticut","hasCredential":"GAF Certified Contractor","aggregateRating":{"@type":"AggregateRating","ratingValue":"5","bestRating":"5","ratingCount":"87"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0c0f;
+  --deep:#13151a;
+  --panel:#1c1f27;
+  --steel:#252931;
+  --wire:#363b47;
+  --amber:#e8a020;
+  --amber2:#f5bc4a;
+  --amber-pale:#fdf0d0;
+  --white:#ffffff;
+  --off:#f4f3ef;
+  --smoke:#c8c9cc;
+  --muted:#7a7d87;
+  --red:#d63031;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Barlow',sans-serif;background:var(--off);color:var(--ink);overflow-x:hidden}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--deep)}
+::-webkit-scrollbar-thumb{background:var(--amber);border-radius:3px}
+
+/* ── NAV ── */
+/* ── NAV ── */
+#nav{
+  position:fixed;top:0;left:0;right:0;
+  height:72px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 2.5rem;
+  background:#0b0c0f;
+  border-bottom:1px solid rgba(232,160,32,.18);
+  z-index:9000;
+}
+.nav-logo{display:flex;align-items:center;gap:10px;cursor:pointer;text-decoration:none}
+.nav-logo img{height:48px;width:auto}
+.nav-desktop-links{display:flex;align-items:center;gap:4px}
+.nav-desktop-links a{
+  font-family:'Barlow Condensed',sans-serif;font-size:.78rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.65);
+  padding:.5rem .9rem;border-radius:2px;text-decoration:none;
+  transition:color .2s;cursor:pointer;border:none;background:none
+}
+.nav-desktop-links a:hover{color:var(--amber)}
+.nav-cta-btn{
+  background:var(--amber)!important;color:#0b0c0f!important;
+  padding:.55rem 1.3rem!important;border-radius:2px!important;
+  font-weight:800!important;letter-spacing:.1em!important
+}
+.nav-cta-btn:hover{background:var(--amber2)!important}
+.nav-emergency-pill{
+  display:flex;align-items:center;gap:6px;
+  background:rgba(214,48,49,.15);border:1px solid rgba(214,48,49,.4);
+  color:#ff6b6b;padding:.3rem .85rem;border-radius:100px;
+  font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;transition:background .2s;white-space:nowrap
+}
+.nav-emergency-pill:hover{background:rgba(214,48,49,.28)}
+.nav-emergency-pill::before{content:'';width:7px;height:7px;border-radius:50%;background:#ff6b6b;animation:blink 1s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+/* hamburger — hidden on desktop */
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:none}
+.hamburger span{display:block;width:24px;height:2px;background:#ffffff;transition:.3s}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+
+/* ── MOBILE MENU — lives in <body>, NOT inside <nav> ── */
+#mobileMenu{
+  display:none;
+  position:fixed;
+  top:60px;left:0;right:0;bottom:0;
+  background:#0b0c0f;
+  z-index:8999;
+  flex-direction:column;
+  overflow-y:auto;
+  border-top:3px solid var(--amber);
+}
+#mobileMenu.open{display:flex}
+#mobileMenu a{
+  display:block;
+  padding:1.2rem 1.5rem;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:1.25rem;
+  font-weight:700;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:#ffffff;
+  text-decoration:none;
+  border-bottom:1px solid rgba(255,255,255,.07);
+  cursor:pointer;
+}
+#mobileMenu a:active{color:var(--amber)}
+#mobileMenu a.mob-cta{
+  margin:1rem 1.5rem;
+  background:var(--amber);
+  color:#0b0c0f;
+  text-align:center;
+  border-radius:3px;
+  border-bottom:none;
+  padding:1rem 1.5rem;
+  font-size:1rem;
+}
+
+/* Hero form — prevent iOS zoom on input focus */
+.hero-right{width:100%}
+.hero-card .form-field input,
+.hero-card .form-field select,
+.hero-card .form-field textarea{font-size:16px}
+
+/* ── PAGES ── */
+.page{display:none;padding-top:72px;animation:fadeUp .45s ease both;position:relative;z-index:1}
+.page.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ═══════════════════════════════════════
+   HERO
+═══════════════════════════════════════ */
+.hero{
+  min-height:calc(100vh - 72px);
+  background:var(--deep);
+  position:relative;overflow:hidden;
+  display:grid;place-items:center;
+}
+
+/* diagonal stripe texture */
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    repeating-linear-gradient(
+      -55deg,
+      transparent 0px,transparent 38px,
+      rgba(232,160,32,.035) 38px,rgba(232,160,32,.035) 39px
+    );
+  pointer-events:none;
+}
+
+/* big ambient glow */
+.hero::after{
+  content:'';position:absolute;
+  width:900px;height:900px;
+  right:-200px;top:-100px;
+  background:radial-gradient(circle,rgba(232,160,32,.09) 0%,transparent 68%);
+  pointer-events:none;
+}
+
+.hero-wrap{
+  position:relative;z-index:2;
+  max-width:1280px;width:100%;
+  padding:4rem 2.5rem;
+  display:grid;grid-template-columns:1fr 420px;
+  gap:5rem;align-items:center;
+}
+
+/* LEFT */
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(214,48,49,.15);border:1px solid rgba(214,48,49,.45);
+  color:#ff7675;padding:.35rem 1rem;border-radius:100px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  margin-bottom:1.4rem;
+}
+.hero-badge::before{content:'';width:7px;height:7px;border-radius:50%;background:#ff7675;animation:blink 1s infinite}
+
+.hero h1{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(3.8rem,7.5vw,7.2rem);
+  font-weight:900;line-height:.9;
+  color:var(--white);
+  margin-bottom:1.2rem;
+  text-transform:uppercase;
+}
+.hero h1 span{
+  color:transparent;
+  -webkit-text-stroke:2px var(--amber);
+}
+.hero h1 em{color:var(--amber);font-style:normal}
+
+.hero-sub{
+  font-size:1.1rem;font-weight:300;
+  color:rgba(255,255,255,.6);
+  line-height:1.75;max-width:560px;
+  margin-bottom:2.5rem;
+}
+.hero-sub strong{color:rgba(255,255,255,.9);font-weight:600}
+
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2.8rem}
+
+.btn-amber{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--amber);color:var(--ink);
+  padding:.9rem 2rem;border-radius:2px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:800;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;border:none;cursor:pointer;
+  transition:all .2s;
+  box-shadow:0 0 0 0 rgba(232,160,32,.5);
+}
+.btn-amber:hover{background:var(--amber2);transform:translateY(-2px);box-shadow:0 6px 30px rgba(232,160,32,.35)}
+
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;color:var(--white);
+  padding:.9rem 2rem;border-radius:2px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:700;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;border:1px solid rgba(255,255,255,.25);cursor:pointer;
+  transition:all .2s;
+}
+.btn-outline:hover{border-color:var(--amber);color:var(--amber)}
+
+.btn-red{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--red);color:var(--white);
+  padding:.9rem 2rem;border-radius:2px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:800;font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;
+  text-decoration:none;border:none;cursor:pointer;
+  transition:all .2s;
+}
+.btn-red:hover{background:#e84040;transform:translateY(-2px)}
+
+.hero-trust{display:flex;gap:.7rem;flex-wrap:wrap}
+.trust-chip{
+  display:flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.1);
+  padding:.4rem .9rem;border-radius:2px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(255,255,255,.75);
+}
+.trust-chip .dot{width:6px;height:6px;border-radius:50%;background:var(--amber)}
+
+/* RIGHT – hero card */
+.hero-card{
+  background:var(--panel);
+  border:1px solid var(--wire);
+  border-top:3px solid var(--amber);
+  padding:2.5rem;border-radius:4px;
+  position:relative;
+}
+.hero-card::before{
+  content:'FREE ESTIMATE';
+  position:absolute;top:-13px;left:2rem;
+  background:var(--amber);color:var(--ink);
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:.65rem;font-weight:800;letter-spacing:.15em;
+  padding:.2rem .8rem;border-radius:2px;
+}
+.hero-card h3{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:1.4rem;font-weight:800;letter-spacing:.05em;
+  color:var(--white);margin-bottom:.4rem;text-transform:uppercase;
+}
+.hero-card p{font-size:.85rem;color:var(--smoke);margin-bottom:1.5rem;line-height:1.6}
+.form-field{margin-bottom:1rem}
+.form-field input,.form-field select,.form-field textarea{
+  width:100%;padding:.75rem 1rem;
+  background:var(--steel);
+  border:1px solid var(--wire);
+  border-radius:2px;
+  font-family:'Barlow',sans-serif;font-size:.88rem;color:var(--white);
+  transition:border-color .2s;
+}
+.form-field input::placeholder,.form-field textarea::placeholder{color:var(--muted)}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{
+  outline:none;border-color:var(--amber);
+}
+.form-field select option{background:var(--steel);color:var(--white)}
+.form-field textarea{height:80px;resize:none}
+.hero-card-phone{
+  text-align:center;margin-top:1.2rem;padding-top:1.2rem;
+  border-top:1px solid var(--wire);
+}
+.hero-card-phone span{font-size:.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;display:block;margin-bottom:.3rem}
+.hero-card-phone a{
+  font-family:'Barlow Condensed',sans-serif;font-size:1.9rem;font-weight:900;
+  color:var(--amber);letter-spacing:.05em;text-decoration:none;display:block;
+}
+.hero-card-phone a:hover{color:var(--amber2)}
+
+/* ── TICKER BAR ── */
+.ticker{
+  background:var(--amber);
+  padding:.8rem 0;overflow:hidden;
+  position:relative;
+}
+.ticker-inner{
+  display:flex;gap:0;
+  animation:ticker 30s linear infinite;
+  width:max-content;
+}
+.ticker-item{
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:800;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--ink);padding:0 2rem;white-space:nowrap;
+  display:flex;align-items:center;gap:.8rem;
+}
+.ticker-item::before{content:'◆';font-size:.5rem;opacity:.5}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ═══════════════════════════════════════
+   SECTIONS
+═══════════════════════════════════════ */
+.section{padding:6rem 2.5rem}
+.container{max-width:1280px;margin:0 auto}
+
+.label{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:.7rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:.7rem;display:block;
+}
+.section-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(2.4rem,4.5vw,4rem);font-weight:900;
+  text-transform:uppercase;line-height:.95;margin-bottom:1rem;
+}
+.rule{width:50px;height:3px;background:var(--amber);margin:1rem 0 1.5rem}
+
+/* ═══════════════════════════════════════
+   STATS STRIP
+═══════════════════════════════════════ */
+.stats-strip{background:var(--deep);padding:3rem 2.5rem;border-top:1px solid var(--wire);border-bottom:1px solid var(--wire)}
+.stats-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.stat-box{
+  text-align:center;padding:2rem 1rem;
+  border-right:1px solid var(--wire);
+  position:relative;
+}
+.stat-box:last-child{border-right:none}
+.stat-box::after{
+  content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);
+  width:40px;height:2px;background:var(--amber);
+}
+.stat-num{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:3.5rem;font-weight:900;color:var(--white);
+  line-height:1;display:block;
+}
+.stat-label{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:.3rem;display:block}
+
+/* ═══════════════════════════════════════
+   SERVICES
+═══════════════════════════════════════ */
+.services-section{background:var(--off)}
+.services-header{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:end;margin-bottom:3rem}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:rgba(0,0,0,.08)}
+
+.svc-card{
+  background:var(--white);padding:2.5rem 2rem;
+  cursor:pointer;position:relative;overflow:hidden;
+  transition:all .3s;
+}
+.svc-card::before{
+  content:'';position:absolute;left:0;top:0;bottom:0;
+  width:4px;background:var(--amber);
+  transform:scaleY(0);transform-origin:bottom;transition:transform .3s;
+}
+.svc-card:hover::before{transform:scaleY(1)}
+.svc-card:hover{background:var(--deep);color:var(--white)}
+.svc-card:hover .svc-title{color:var(--white)}
+.svc-card:hover .svc-text{color:var(--smoke)}
+.svc-card:hover .svc-link{color:var(--amber)}
+.svc-num{
+  font-family:'Barlow Condensed',sans-serif;font-size:.65rem;font-weight:800;
+  letter-spacing:.2em;color:var(--amber);margin-bottom:.8rem;display:block;
+}
+.svc-icon-wrap{
+  width:52px;height:52px;background:rgba(232,160,32,.1);
+  border:1px solid rgba(232,160,32,.25);border-radius:2px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.5rem;margin-bottom:1.2rem;transition:background .3s;
+}
+.svc-card:hover .svc-icon-wrap{background:rgba(232,160,32,.2)}
+.svc-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:1.35rem;font-weight:800;text-transform:uppercase;
+  letter-spacing:.03em;margin-bottom:.6rem;color:var(--ink);
+  transition:color .3s;
+}
+.svc-text{font-size:.88rem;line-height:1.7;color:#555;transition:color .3s}
+.svc-link{
+  display:inline-flex;align-items:center;gap:4px;
+  font-family:'Barlow Condensed',sans-serif;font-size:.75rem;
+  font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--amber);margin-top:1.2rem;cursor:pointer;text-decoration:none;
+  transition:gap .2s;
+}
+.svc-link:hover{gap:10px}
+
+/* ═══════════════════════════════════════
+   PROJECTS / GALLERY
+═══════════════════════════════════════ */
+.projects-section{background:var(--deep)}
+.projects-header{
+  display:flex;justify-content:space-between;align-items:flex-end;
+  margin-bottom:3rem;flex-wrap:wrap;gap:1rem;
+}
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  grid-template-rows:280px 280px;
+  gap:6px;
+}
+/* Layout: big left, 4 smaller right */
+.proj-card{position:relative;overflow:hidden;cursor:pointer;border-radius:3px}
+.proj-card:nth-child(1){grid-column:1/6;grid-row:1/3}
+.proj-card:nth-child(2){grid-column:6/9;grid-row:1/2}
+.proj-card:nth-child(3){grid-column:9/13;grid-row:1/2}
+.proj-card:nth-child(4){grid-column:6/9;grid-row:2/3}
+.proj-card:nth-child(5){grid-column:9/13;grid-row:2/3}
+
+.proj-img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .6s ease;display:block;
+}
+.proj-card:hover .proj-img{transform:scale(1.06)}
+
+/* placeholder image gradient for demo */
+.proj-placeholder{
+  width:100%;height:100%;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  transition:transform .6s ease;
+  position:relative;
+}
+.proj-card:hover .proj-placeholder{transform:scale(1.06)}
+
+.proj-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(11,12,15,.88) 0%,rgba(11,12,15,.1) 55%,transparent 100%);
+  transition:opacity .3s;
+}
+.proj-card:hover .proj-overlay{opacity:.7}
+.proj-meta{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:1.5rem;
+  transform:translateY(6px);transition:transform .3s;
+}
+.proj-card:hover .proj-meta{transform:translateY(0)}
+.proj-cat{
+  font-family:'Barlow Condensed',sans-serif;font-size:.65rem;
+  font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--amber);margin-bottom:.3rem;display:block;
+}
+.proj-name{
+  font-family:'Barlow Condensed',sans-serif;font-size:1.15rem;
+  font-weight:800;text-transform:uppercase;color:var(--white);letter-spacing:.04em;
+}
+.proj-card:nth-child(1) .proj-name{font-size:1.55rem}
+.proj-loc{font-size:.78rem;color:rgba(255,255,255,.6);margin-top:.2rem}
+
+.proj-replace-note{
+  text-align:center;margin-top:1.5rem;
+  font-size:.8rem;color:var(--muted);font-style:italic;
+  padding:.8rem;border:1px dashed var(--wire);border-radius:3px;
+}
+
+/* ═══════════════════════════════════════
+   STORM / INSURANCE SPLIT
+═══════════════════════════════════════ */
+.split-section{background:var(--off)}
+.split-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.split-left{
+  background:var(--deep);padding:5rem 4rem 5rem 2.5rem;
+  position:relative;clip-path:polygon(0 0,100% 0,92% 100%,0 100%);
+}
+.split-right{background:var(--off);padding:5rem 2.5rem 5rem 5rem}
+.split-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(2rem,3.5vw,3rem);font-weight:900;
+  text-transform:uppercase;line-height:.95;color:var(--white);
+}
+.split-title em{color:var(--amber);font-style:normal}
+.split-list{list-style:none;margin-top:1.5rem}
+.split-list li{
+  display:flex;gap:12px;padding:.7rem 0;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  font-size:.92rem;color:rgba(255,255,255,.75);line-height:1.5;
+}
+.split-list li::before{content:'→';color:var(--amber);font-weight:700;flex-shrink:0;margin-top:2px}
+
+/* ═══════════════════════════════════════
+   PROCESS
+═══════════════════════════════════════ */
+.process-section{background:var(--ink);padding:6rem 2.5rem}
+.process-row{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:0;margin-top:3.5rem;
+  position:relative;
+}
+.process-row::before{
+  content:'';position:absolute;top:36px;left:12%;right:12%;
+  height:1px;background:linear-gradient(90deg,var(--amber),rgba(232,160,32,.2));
+}
+.proc-step{text-align:center;padding:0 1.5rem;position:relative}
+.proc-num{
+  width:72px;height:72px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--amber);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Barlow Condensed',sans-serif;font-size:2rem;font-weight:900;
+  color:var(--amber);margin:0 auto 1.5rem;
+  position:relative;z-index:1;
+  transition:all .3s;
+}
+.proc-step:hover .proc-num{background:var(--amber);color:var(--ink)}
+.proc-title{
+  font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;
+  font-weight:800;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--white);margin-bottom:.5rem;
+}
+.proc-text{font-size:.82rem;line-height:1.65;color:var(--muted)}
+
+/* ═══════════════════════════════════════
+   TESTIMONIALS
+═══════════════════════════════════════ */
+.testimonials-section{background:var(--off)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.testi-card{
+  background:var(--white);padding:2.2rem;
+  border-radius:3px;
+  border-bottom:3px solid transparent;
+  transition:border-color .3s,transform .3s;
+  box-shadow:0 2px 20px rgba(0,0,0,.06);
+}
+.testi-card:hover{border-color:var(--amber);transform:translateY(-4px)}
+.testi-stars{color:var(--amber);font-size:.9rem;margin-bottom:.8rem;letter-spacing:2px}
+.testi-text{font-size:.92rem;line-height:1.75;color:#444;margin-bottom:1.4rem;font-style:italic}
+.testi-author{font-weight:700;font-size:.85rem;color:var(--ink)}
+.testi-city{font-size:.75rem;color:var(--muted);margin-top:.1rem}
+.testi-quote-mark{
+  font-family:'Playfair Display',serif;font-size:4.5rem;
+  color:var(--amber);opacity:.2;line-height:.7;
+  display:block;margin-bottom:.3rem;
+}
+
+/* ═══════════════════════════════════════
+   EMERGENCY STRIP
+═══════════════════════════════════════ */
+.emergency-strip{
+  background:linear-gradient(135deg,#8b0000 0%,var(--red) 100%);
+  padding:4.5rem 2.5rem;text-align:center;
+  position:relative;overflow:hidden;
+}
+.emergency-strip::before{
+  content:'';position:absolute;inset:0;
+  background:repeating-linear-gradient(-45deg,transparent,transparent 30px,rgba(255,255,255,.03) 30px,rgba(255,255,255,.03) 31px);
+}
+.emergency-strip > *{position:relative;z-index:1}
+.emergency-strip h2{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(2rem,5vw,4rem);font-weight:900;
+  text-transform:uppercase;color:var(--white);letter-spacing:.04em;margin-bottom:.4rem;
+}
+.emergency-strip p{color:rgba(255,255,255,.8);font-size:1.05rem;margin-bottom:1.5rem}
+.emergency-num{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(2.5rem,6vw,5.5rem);font-weight:900;
+  color:var(--white);letter-spacing:.06em;display:block;
+  text-decoration:none;margin-bottom:1.5rem;
+  text-shadow:0 0 60px rgba(255,255,255,.25);
+}
+.emergency-num:hover{color:var(--amber-pale)}
+
+/* ═══════════════════════════════════════
+   SOCIAL
+═══════════════════════════════════════ */
+.social-section{background:var(--panel);padding:4rem 2.5rem}
+.social-cards{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem;max-width:700px}
+.sc{
+  display:flex;gap:1.2rem;align-items:center;
+  padding:1.8rem;border-radius:4px;
+  text-decoration:none;transition:transform .2s;
+  border:1px solid transparent;
+}
+.sc:hover{transform:translateY(-3px)}
+.sc.ig{background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);border-color:rgba(255,255,255,.1)}
+.sc.fb{background:#1877f2;border-color:rgba(255,255,255,.1)}
+.sc-icon{font-size:2.4rem;flex-shrink:0}
+.sc strong{display:block;color:var(--white);font-size:1rem;font-weight:700;margin-bottom:.15rem}
+.sc span{color:rgba(255,255,255,.7);font-size:.8rem;line-height:1.4}
+
+/* ═══════════════════════════════════════
+   SERVICE AREAS
+═══════════════════════════════════════ */
+.areas-section{background:var(--off)}
+.county-block{margin-bottom:3rem}
+.county-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:1.1rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;
+  color:var(--ink);padding-bottom:.6rem;margin-bottom:1rem;
+  border-bottom:2px solid var(--amber);display:inline-block;
+}
+.city-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem}
+.city-tag{
+  background:var(--white);border:1px solid rgba(0,0,0,.1);
+  padding:.55rem .9rem;border-radius:2px;text-align:center;
+  font-size:.8rem;font-weight:500;color:#444;
+  transition:all .2s;cursor:default;
+}
+.city-tag:hover{background:var(--amber);color:var(--ink);border-color:var(--amber);font-weight:700}
+
+/* ═══════════════════════════════════════
+   CTA BANNER
+═══════════════════════════════════════ */
+.cta-banner{
+  background:var(--deep);
+  border-top:1px solid var(--wire);
+  border-bottom:1px solid var(--wire);
+  padding:4rem 2.5rem;
+  display:grid;grid-template-columns:1fr auto;
+  align-items:center;gap:3rem;
+  max-width:1280px;margin:0 auto;
+}
+.cta-banner-wrap{background:var(--ink)}
+.cta-banner h2{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(1.8rem,3.5vw,3rem);font-weight:900;
+  text-transform:uppercase;color:var(--white);line-height:.95;
+  margin-bottom:.5rem;
+}
+.cta-banner h2 span{color:var(--amber)}
+.cta-banner p{color:var(--muted);font-size:.9rem}
+.cta-banner-btns{display:flex;gap:1rem;flex-wrap:wrap;flex-shrink:0}
+
+/* ═══════════════════════════════════════
+   ABOUT PAGE
+═══════════════════════════════════════ */
+.about-two-col{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start}
+.about-hero-section{
+  background:var(--deep);padding:7rem 2.5rem 5rem;
+  position:relative;overflow:hidden;
+}
+.about-hero-section::after{
+  content:'';position:absolute;right:-50px;top:-50px;
+  width:500px;height:500px;
+  background:radial-gradient(circle,rgba(232,160,32,.08) 0%,transparent 70%);
+}
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:6rem;align-items:center;max-width:1280px;margin:0 auto;position:relative;z-index:1}
+.about-title{
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(3rem,6vw,5.5rem);font-weight:900;
+  text-transform:uppercase;line-height:.88;color:var(--white);
+}
+.about-title span{color:var(--amber)}
+.about-body{font-size:.95rem;line-height:1.8;color:rgba(255,255,255,.65);margin-top:1.5rem}
+.about-body + .about-body{margin-top:1rem}
+.about-stats-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+.about-stat{background:rgba(255,255,255,.04);border:1px solid rgba(232,160,32,.2);padding:1.4rem;border-radius:3px;text-align:center}
+.about-stat strong{display:block;font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:900;color:var(--amber);line-height:1}
+.about-stat span{font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+
+.owner-card{background:var(--panel);border:1px solid var(--wire);border-top:3px solid var(--amber);padding:2.5rem;border-radius:4px}
+.owner-card h3{font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;font-weight:900;text-transform:uppercase;letter-spacing:.04em;color:var(--amber);margin-bottom:.2rem}
+.owner-card .role{font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:1.2rem;display:block}
+.owner-card p{font-size:.9rem;line-height:1.75;color:rgba(255,255,255,.65);margin-bottom:.9rem}
+
+.certs-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.cert-card{background:var(--white);padding:1.8rem 1.4rem;border-radius:3px;text-align:center;border-top:3px solid var(--amber);box-shadow:0 2px 15px rgba(0,0,0,.07);transition:transform .2s}
+.cert-card:hover{transform:translateY(-3px)}
+.cert-card .ci{font-size:2rem;margin-bottom:.7rem}
+.cert-card h4{font-family:'Barlow Condensed',sans-serif;font-size:.95rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.4rem}
+.cert-card p{font-size:.77rem;color:#666;line-height:1.5}
+
+/* ═══════════════════════════════════════
+   SERVICES DETAIL PAGE
+═══════════════════════════════════════ */
+.svc-hero{background:var(--deep);padding:6rem 2.5rem 4rem;position:relative;overflow:hidden}
+.svc-hero::before{content:'';position:absolute;right:0;top:0;width:45%;height:100%;background:linear-gradient(90deg,transparent,rgba(232,160,32,.04))}
+.svc-hero-inner{max-width:1280px;margin:0 auto;position:relative;z-index:1}
+.svc-hero h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(3rem,6vw,5.5rem);font-weight:900;text-transform:uppercase;line-height:.9;color:var(--white)}
+.svc-hero h1 em{color:var(--amber);font-style:normal}
+.svc-hero p{font-size:1.05rem;color:rgba(255,255,255,.6);max-width:600px;margin-top:1rem;line-height:1.7}
+
+.svc-body-wrap{max-width:1280px;margin:0 auto;padding:5rem 2.5rem;display:grid;grid-template-columns:1fr 340px;gap:4rem}
+.prose h2{font-family:'Barlow Condensed',sans-serif;font-size:2rem;font-weight:900;text-transform:uppercase;letter-spacing:.03em;margin:2rem 0 .7rem;color:var(--ink)}
+.prose h3{font-size:1.05rem;font-weight:700;margin:1.4rem 0 .5rem}
+.prose p{font-size:.92rem;line-height:1.8;color:#3a3a3a;margin-bottom:.9rem}
+.prose ul{padding-left:1.2rem;margin-bottom:.9rem}
+.prose ul li{font-size:.92rem;line-height:1.7;color:#3a3a3a;margin-bottom:.25rem}
+
+.sidebar-sticky{position:sticky;top:90px}
+.sidebar-box{background:var(--deep);color:var(--white);padding:2rem;border-radius:4px;border-top:3px solid var(--amber);margin-bottom:1.5rem}
+.sidebar-box h3{font-family:'Barlow Condensed',sans-serif;font-size:1.3rem;font-weight:900;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.4rem;color:var(--white)}
+.sidebar-phone{font-family:'Barlow Condensed',sans-serif;font-size:1.7rem;font-weight:900;color:var(--amber);display:block;text-decoration:none;margin-bottom:.8rem;letter-spacing:.05em}
+.sidebar-phone:hover{color:var(--amber2)}
+.sidebar-box p{font-size:.82rem;color:rgba(255,255,255,.55);line-height:1.6;margin-bottom:1.1rem}
+.badge-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid var(--wire)}
+.badge{background:rgba(232,160,32,.12);border:1px solid rgba(232,160,32,.25);color:var(--amber);padding:.2rem .6rem;border-radius:2px;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+/* ── FAQ ── */
+.faq-section{margin-top:2.5rem}
+.faq-section h2{font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;font-weight:900;text-transform:uppercase;margin-bottom:1.2rem;color:var(--ink)}
+.faq-item{border-bottom:1px solid rgba(0,0,0,.1)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;
+  padding:1.1rem 0;background:none;border:none;cursor:pointer;text-align:left;
+  font-family:'Barlow',sans-serif;font-size:.95rem;font-weight:600;color:var(--ink);
+}
+.faq-icon{color:var(--amber);font-size:1.3rem;flex-shrink:0;transition:transform .3s}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-ans{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-ans p{padding:0 0 1rem;font-size:.88rem;line-height:1.75;color:#555}
+
+/* inline CTA block */
+.inline-cta{background:var(--deep);color:var(--white);padding:2.2rem;border-radius:4px;margin:2rem 0}
+.inline-cta h3{font-family:'Barlow Condensed',sans-serif;font-size:1.7rem;font-weight:900;text-transform:uppercase;color:var(--amber);letter-spacing:.03em;margin-bottom:.4rem}
+.inline-cta p{font-size:.85rem;color:rgba(255,255,255,.6);margin-bottom:1.1rem;line-height:1.6}
+
+/* ═══════════════════════════════════════
+   CONTACT PAGE
+═══════════════════════════════════════ */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:5rem;max-width:1280px;margin:0 auto;padding:5rem 2.5rem}
+.contact-info h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.2rem,4vw,3.5rem);font-weight:900;text-transform:uppercase;line-height:.95;margin-bottom:.5rem}
+.contact-info h2 span{color:var(--amber)}
+.contact-detail{display:flex;gap:1rem;margin-bottom:1.5rem;align-items:flex-start}
+.cd-icon{font-size:1.4rem;margin-top:2px;flex-shrink:0}
+.cd-label{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:.2rem}
+.cd-value{font-size:1.1rem;font-weight:700;color:var(--ink)}
+.cd-value a{color:var(--ink);text-decoration:none}
+.cd-value a:hover{color:var(--amber)}
+
+.contact-form h2{font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;font-weight:900;text-transform:uppercase;margin-bottom:.3rem}
+.f-group{margin-bottom:1.1rem}
+.f-group label{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);display:block;margin-bottom:.35rem}
+.f-group input,.f-group select,.f-group textarea{
+  width:100%;padding:.8rem 1rem;
+  border:1.5px solid rgba(0,0,0,.15);border-radius:2px;
+  font-family:'Barlow',sans-serif;font-size:.9rem;color:var(--ink);
+  background:var(--white);transition:border-color .2s;
+}
+.f-group input:focus,.f-group select:focus,.f-group textarea:focus{outline:none;border-color:var(--amber)}
+.f-group textarea{height:120px;resize:vertical}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+
+/* ═══════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════ */
+footer{background:var(--ink);padding:5rem 2.5rem 2rem}
+.footer-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid var(--wire)}
+.footer-logo img{height:60px;width:auto;margin-bottom:1rem}
+.footer-desc{font-size:.85rem;color:var(--muted);line-height:1.7;margin-bottom:1.2rem}
+.footer-socials{display:flex;gap:.6rem}
+.footer-social{
+  width:36px;height:36px;border-radius:2px;background:var(--panel);
+  display:flex;align-items:center;justify-content:center;
+  font-size:.95rem;text-decoration:none;transition:background .2s;
+  border:1px solid var(--wire);
+}
+.footer-social:hover{background:var(--amber)}
+.footer-col h4{font-family:'Barlow Condensed',sans-serif;font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:1rem}
+.footer-col a{display:block;font-size:.83rem;color:var(--muted);text-decoration:none;margin-bottom:.5rem;cursor:pointer;transition:color .2s}
+.footer-col a:hover{color:var(--amber)}
+.footer-phone{font-family:'Barlow Condensed',sans-serif;font-size:1.4rem;font-weight:900;color:var(--amber);letter-spacing:.05em}
+.footer-bottom{max-width:1280px;margin:2rem auto 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-bottom p{font-size:.75rem;color:rgba(255,255,255,.25)}
+.footer-badges-row{display:flex;gap:.5rem}
+.fb-badge{background:rgba(232,160,32,.12);border:1px solid rgba(232,160,32,.25);color:var(--amber);padding:.25rem .7rem;border-radius:2px;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+═══════════════════════════════════════ */
+/* ═══════════════════════════════════════
+   TABLET — 1100px
+═══════════════════════════════════════ */
+@media(max-width:1100px){
+  .hero-wrap{grid-template-columns:1fr;gap:2.5rem}
+  .hero-card{max-width:100%}
+  .hero-right{width:100%}
+  .projects-grid{
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows:auto;
+    gap:6px;
+  }
+  .proj-card:nth-child(1),
+  .proj-card:nth-child(2),
+  .proj-card:nth-child(3),
+  .proj-card:nth-child(4),
+  .proj-card:nth-child(5){grid-column:auto;grid-row:auto;height:240px}
+  .split-left{clip-path:none;padding:4rem 2.5rem}
+  .split-grid{grid-template-columns:1fr}
+  .split-right{padding:3rem 2.5rem}
+  .about-grid{grid-template-columns:1fr;gap:2.5rem}
+  .about-hero-section .about-grid > div:first-child,
+  .about-hero-section .owner-card{max-width:100%}
+  .svc-body-wrap{grid-template-columns:1fr;gap:2rem;padding:3rem 1.5rem}
+  .sidebar-sticky{position:static}
+  .contact-grid{grid-template-columns:1fr;gap:2rem;padding:3rem 1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem}
+  .cta-banner{grid-template-columns:1fr;gap:1.5rem}
+  .cta-banner-btns{flex-direction:row}
+  /* about inline 2-col grid */
+  .about-hero-section + section .container > div[style*="grid-template-columns:1fr 1fr"]{
+    grid-template-columns:1fr!important;gap:3rem!important
+  }
+}
+
+/* ═══════════════════════════════════════
+   MOBILE — 768px
+═══════════════════════════════════════ */
+@media(max-width:768px){
+  /* NAV — mobile */
+  #nav{padding:0 1rem;height:60px}
+  .nav-logo img{height:38px}
+  .nav-desktop-links{display:none}
+  .nav-emergency-pill{display:none}
+  .hamburger{display:flex}
+  .page{padding-top:60px}
+  #mobileMenu{top:60px}
+
+  /* HERO */
+  .hero{min-height:auto}
+  .hero-wrap{padding:2rem 1.2rem 2.5rem;gap:2rem}
+  .hero h1{font-size:3rem;line-height:.92}
+  .hero-sub{font-size:.95rem;margin-bottom:1.8rem}
+  .hero-btns{flex-direction:column;gap:.75rem}
+  .hero-btns a,.hero-btns button{width:100%;justify-content:center;text-align:center}
+  .hero-trust{flex-wrap:wrap;gap:.5rem}
+  .trust-chip{font-size:.65rem;padding:.35rem .7rem}
+  .hero-card{padding:1.8rem 1.2rem}
+  .hero-card-phone a{font-size:1.5rem}
+
+  /* TICKER */
+  .ticker-item{font-size:.72rem;padding:0 1.2rem}
+
+  /* STATS */
+  .stats-strip{padding:2rem 1.2rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:0}
+  .stat-box{border-right:none;border-bottom:1px solid var(--wire);padding:1.4rem .5rem}
+  .stat-box:nth-child(1),.stat-box:nth-child(2){border-bottom:1px solid var(--wire)}
+  .stat-box:nth-child(3),.stat-box:nth-child(4){border-bottom:none}
+  .stat-box:nth-child(odd){border-right:1px solid var(--wire)}
+  .stat-num{font-size:2.8rem}
+
+  /* SECTIONS */
+  .section{padding:3.5rem 1.2rem}
+  .section-title{font-size:2.2rem}
+  .container{padding:0}
+
+  /* SERVICES */
+  .services-header{grid-template-columns:1fr;gap:1rem;margin-bottom:2rem}
+  .services-grid{grid-template-columns:1fr;gap:0;background:none}
+  .svc-card{border-bottom:1px solid rgba(0,0,0,.08);padding:2rem 1.5rem}
+  .svc-card:last-child{border-bottom:none}
+
+  /* PROJECTS */
+  .projects-section{padding:3.5rem 1.2rem}
+  .projects-header{flex-direction:column;align-items:flex-start;gap:1rem;margin-bottom:2rem}
+  .projects-grid{grid-template-columns:1fr;grid-template-rows:auto;gap:8px}
+  .proj-card:nth-child(n){grid-column:auto;grid-row:auto;height:210px}
+  .proj-replace-note{margin-top:1.2rem;font-size:.75rem}
+
+  /* SPLIT */
+  .split-grid{grid-template-columns:1fr}
+  .split-left{clip-path:none;padding:3rem 1.2rem}
+  .split-right{padding:3rem 1.2rem}
+  .split-title{font-size:2rem}
+
+  /* PROCESS */
+  .process-section{padding:3.5rem 1.2rem}
+  .process-row{grid-template-columns:1fr 1fr;gap:2rem}
+  .process-row::before{display:none}
+  .proc-step{padding:0 .5rem}
+
+  /* TESTIMONIALS */
+  .testi-grid{grid-template-columns:1fr;gap:1rem}
+
+  /* EMERGENCY */
+  .emergency-strip{padding:3rem 1.2rem}
+  .emergency-num{font-size:3rem}
+
+  /* SOCIAL */
+  .social-section{padding:3rem 1.2rem}
+  .social-cards{grid-template-columns:1fr;gap:1rem;max-width:100%}
+
+  /* AREAS */
+  .county-block{margin-bottom:2rem}
+  .city-grid{grid-template-columns:repeat(2,1fr);gap:.4rem}
+  .areas-section{padding:3rem 1.2rem}
+
+  /* CTA BANNER */
+  .cta-banner{padding:2.5rem 1.2rem;grid-template-columns:1fr;gap:1.5rem}
+  .cta-banner h2{font-size:1.8rem}
+  .cta-banner-btns{flex-direction:column;width:100%}
+  .cta-banner-btns a{width:100%;justify-content:center;text-align:center}
+
+  /* ABOUT */
+  .about-hero-section{padding:4rem 1.2rem 3rem}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .about-title{font-size:2.8rem}
+  .about-stats-row{grid-template-columns:1fr 1fr;gap:.75rem}
+  .about-stat strong{font-size:2rem}
+  .owner-card{padding:1.8rem 1.2rem}
+  .certs-row{grid-template-columns:1fr 1fr;gap:.75rem}
+  .cert-card{padding:1.4rem 1rem}
+
+  /* about second section */
+  .about-two-col{grid-template-columns:1fr!important;gap:2.5rem!important}
+  .about-hero-section + .section{padding:3rem 1.2rem}
+
+  /* SERVICE HERO */
+  .svc-hero{padding:4rem 1.2rem 2.5rem}
+  .svc-hero h1{font-size:2.5rem}
+  .svc-hero-inner{padding:0}
+  .svc-body-wrap{padding:2.5rem 1.2rem;grid-template-columns:1fr;gap:1.5rem}
+  .prose h2{font-size:1.6rem}
+
+  /* CONTACT */
+  .contact-grid{padding:2.5rem 1.2rem;grid-template-columns:1fr;gap:2rem}
+  .contact-info h2{font-size:2.2rem}
+  .f-row{grid-template-columns:1fr}
+
+  /* FOOTER */
+  footer{padding:3rem 1.2rem 1.5rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-bottom{flex-direction:column;text-align:center;gap:.75rem}
+  .footer-badges-row{justify-content:center}
+  .footer-logo img{height:50px}
+}
+
+/* ═══════════════════════════════════════
+   SMALL MOBILE — 480px
+═══════════════════════════════════════ */
+@media(max-width:480px){
+  .hero h1{font-size:2.6rem}
+  .hero-badge{font-size:.62rem}
+  .services-grid{grid-template-columns:1fr}
+  .certs-row{grid-template-columns:1fr}
+  .about-stats-row{grid-template-columns:1fr 1fr}
+  .city-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .process-row{grid-template-columns:1fr}
+  .testi-card{padding:1.6rem 1.2rem}
+  .section-title{font-size:1.9rem}
+  .projects-grid{gap:6px}
+  .proj-card:nth-child(n){height:180px}
+  .emergency-num{font-size:2.5rem}
+  .emergency-strip h2{font-size:1.8rem}
+  .split-title{font-size:1.8rem}
+  .about-title{font-size:2.2rem}
+  .svc-hero h1{font-size:2rem}
+  /* make all btn full-width on tiny screens where stacked */
+  .btn-amber,.btn-outline,.btn-red{font-size:.82rem;padding:.8rem 1.4rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav id="nav">
+  <a class="nav-logo" onclick="show('home')">
+    <img src="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAE9AbIDASIAAhEBAxEB/8QAHQABAAICAwEBAAAAAAAAAAAAAAUGBwgDBAkBAv/EAE0QAAEDAwIDBAUHCQYEBQUBAAEAAgMEBQYHERIhMQgTQVEUImFxgRUjMkJSkdEWF1NXYpShscEkM3KCkuElNkNzNDiys8I3RGN0g4T/xAAbAQEAAgMBAQAAAAAAAAAAAAAABQYCAwQBB//EADQRAQABAwIDBAkEAgMBAAAAAAABAgMEBRESITEGQVFhEyIycYGRodHhFCNCwSTwM1Kxcv/aAAwDAQACEQMRAD8A0yREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERARF9AJIAQc9to6m4XCChooHz1NRII4omN3c9xOwAHnusia0aM5XpbTWmpvsTZKe4wB3exDdsUu27onH7Q/itmexHoWLJSw6jZXSb3KZu9qppW/+HYR/ekH658PIe9bH6k4XZM+w+txm/wBOJaWqZ6rwBxwvH0ZGnwcD+Hig8i0Vz1h08vemma1eOXmMnu3F1NUAepURE+q9v9R4FUxAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEXap4WsfFJVRyCnefpDluPHZW8YXR1MDJ6OveWPG7SW7jZSGJpeRmRPoY3mO7fm5cjMtY+3pJ2iVGX0K2T4PXt37meGT37hVmqppaWofBOwskYdiCsMrT8nE2m9RMMrGVZv/wDHVu7kFkuM9EyrgpnyxP32LefT2Lo1EEsDuGWJ8Z8nDZZNwb/lml/zf+oqE1PaN6E7c/X/AKKczdBtWdPpy6Kp32idvfsjsfVK7mXOPVT3zz9ykDqtluxjoc/Nb2zM8kpXfk7QS/MRvbyq5h4f4W+Pt5LHvZw0juOqubRUfBLBZaRwkuFUBya3f6DT9p3+69NMds1tx6x0lmtFJHSUNHE2KGJg2DWgKrJl3D3VPB9SOKNvuDWj+QVbwLP8VzgXA41dYq35PqXU1QG8i1w8R5tPgfFa4dt3XT5JpZ9OMTrNq+ZvDdaqJ3OFh/6IP2j4+Q5eK1c0O1NvOl+cU9+tznS0ziI62lJ9WeLfmPf5HzQeg/aQ0kt2quES0XCyG9UjTJbqkj6L9voH9l3ReZWRWe42C9VVnu1LJS11JKYponjYtcF624LlNmzPFaDI7DVtqqGsiD2OB5tPi1w8HA8iFgTtnaGszazvzXG6UDIaCImohjHOshA/9bfDz6eSDz+AJIAG+6kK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qmZ809bt0W6eGiNoERFqZiIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIg+g7LmpKuopJhNTyvjeOhaVwIsqa6qJ3pnaXkxFUbSu9kzR2zYrlHv4d4wfzCt1FW0tbF3lNMyVvsPRYbBXPR1tTRyiSmmfG4eIKtGn9qsixtTkevH1/KFy9EtXfWterP0ZLvWNW64hz+7EE5/wCowdfePFRNswmKOYvrp+9YDyawbb+9cNkzT6MVzj//AKs/qFMXPK7XSQh0MnpMjhuGs/qfBTvHomV/lVbRMde75x3o3h1Oz+xG/Pv/AD3JimpqejgEcEUcMY8GjYKIvGU2+gBZG70iUfVZ0HxVJvOSXG5Oc10ndQ+EbDsPj5qG3Ubndq9o9Hh07R4z/UOvG0PeePInefD8pi85FcbmSySQxwn/AKbOQ+PmoclfEVQv5F2/Xx3at5809btUWqeGiNoERFpbBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREH3dN18RAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREH/2Q==" alt="GEGA Logo">
+  </a>
+  <div class="nav-desktop-links">
+    <a onclick="show('home')">Home</a>
+    <a onclick="show('about')">About</a>
+    <a onclick="show('services')">Services</a>
+    <a onclick="show('areas')">Service Areas</a>
+    <a onclick="show('contact')">Contact</a>
+    <a href="tel:4752950611" class="nav-cta-btn">📞 Free Estimate</a>
+  </div>
+  <a href="tel:4752950611" class="nav-emergency-pill">⚡ 24/7 Emergency: 475-295-0611</a>
+  <div class="hamburger" id="burger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+</nav>
+<!-- MOBILE MENU — sibling of nav, outside its stacking context -->
+<div id="mobileMenu">
+  <a onclick="show('home')">Home</a>
+  <a onclick="show('about')">About Us</a>
+  <a onclick="show('services')">Services</a>
+  <a onclick="show('areas')">Service Areas</a>
+  <a onclick="show('contact')">Contact</a>
+  <a href="tel:4752950611" class="mob-cta">📞 Call Now — 475-295-0611</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     HOME
+═══════════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-wrap container">
+      <div class="hero-left">
+        <div class="hero-badge">⚡ 24/7 Storm Emergency Response</div>
+        <h1>Connecticut's<br><span>Premier</span><br>Roofing &<br><em>Masonry</em></h1>
+        <p class="hero-sub">
+          <strong>GAF Certified. A+ BBB Rated. Family-Owned.</strong><br>
+          From emergency roof repair to full replacements — GEGA delivers craftsmanship Connecticut homeowners trust.
+        </p>
+        <div class="hero-btns">
+          <a href="tel:4752950611" class="btn-amber">📞 Call for Free Estimate</a>
+          <a href="tel:4752950611" class="btn-red">🚨 Emergency Line</a>
+          <a onclick="show('services')" class="btn-outline">Our Services →</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-chip"><div class="dot"></div>GAF Certified</div>
+          <div class="trust-chip"><div class="dot"></div>A+ BBB Rating</div>
+          <div class="trust-chip"><div class="dot"></div>Licensed & Insured</div>
+          <div class="trust-chip"><div class="dot"></div>Family Owned</div>
+          <div class="trust-chip"><div class="dot"></div>Insurance Claims Help</div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <h3>Get Your Free Estimate</h3>
+          <p>Fast response. No pressure. Honest assessment.</p>
+          <div class="form-field"><input type="text" placeholder="Your Full Name"></div>
+          <div class="form-field"><input type="tel" placeholder="Phone Number"></div>
+          <div class="form-field"><input type="text" placeholder="City / Town in CT"></div>
+          <div class="form-field">
+            <select>
+              <option value="">Select Service...</option>
+              <option>Roof Repair</option>
+              <option>Roof Replacement</option>
+              <option>Storm Damage / Emergency</option>
+              <option>Insurance Claim Assistance</option>
+              <option>Masonry Services</option>
+              <option>Chimney Repair</option>
+              <option>Not Sure – Need Inspection</option>
+            </select>
+          </div>
+          <div class="form-field"><textarea placeholder="Describe the issue briefly..."></textarea></div>
+          <button class="btn-amber" style="width:100%;justify-content:center" onclick="submitForm(this)">Request Free Estimate →</button>
+          <div class="hero-card-phone">
+            <span>Or call directly — we pick up</span>
+            <a href="tel:4752950611">475-295-0611</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-inner">
+      <div class="ticker-item">GAF Certified Contractor</div>
+      <div class="ticker-item">A+ BBB Rating</div>
+      <div class="ticker-item">24/7 Emergency Response</div>
+      <div class="ticker-item">Licensed & Insured in CT</div>
+      <div class="ticker-item">Storm Damage Specialists</div>
+      <div class="ticker-item">Insurance Claims Assistance</div>
+      <div class="ticker-item">Free Estimates</div>
+      <div class="ticker-item">Family Owned & Operated</div>
+      <div class="ticker-item">Serving All of Connecticut</div>
+      <!-- duplicate for seamless loop -->
+      <div class="ticker-item">GAF Certified Contractor</div>
+      <div class="ticker-item">A+ BBB Rating</div>
+      <div class="ticker-item">24/7 Emergency Response</div>
+      <div class="ticker-item">Licensed & Insured in CT</div>
+      <div class="ticker-item">Storm Damage Specialists</div>
+      <div class="ticker-item">Insurance Claims Assistance</div>
+      <div class="ticker-item">Free Estimates</div>
+      <div class="ticker-item">Family Owned & Operated</div>
+      <div class="ticker-item">Serving All of Connecticut</div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-strip">
+    <div class="stats-grid">
+      <div class="stat-box"><span class="stat-num">500+</span><span class="stat-label">Projects Completed</span></div>
+      <div class="stat-box"><span class="stat-num">A+</span><span class="stat-label">BBB Rating</span></div>
+      <div class="stat-box"><span class="stat-num">24/7</span><span class="stat-label">Emergency Response</span></div>
+      <div class="stat-box"><span class="stat-num">100%</span><span class="stat-label">Licensed & Insured</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="section services-section">
+    <div class="container">
+      <div class="services-header">
+        <div>
+          <span class="label">What We Do</span>
+          <h2 class="section-title">Expert Roofing & Masonry<br>Across Connecticut</h2>
+          <div class="rule"></div>
+        </div>
+        <p style="color:#555;font-size:.95rem;line-height:1.75;max-width:420px">From Fairfield County to Hartford to New Haven — GEGA delivers professional-grade work that lasts. Every job backed by our GAF certification and A+ reputation.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card" onclick="showSvc('roof-repair')">
+          <span class="svc-num">01</span>
+          <div class="svc-icon-wrap">🔨</div>
+          <div class="svc-title">Roof Repair CT</div>
+          <p class="svc-text">Fast, accurate repair for leaks, missing shingles, ice dam damage, and flashing failures. We find the real source — no guessing.</p>
+          <span class="svc-link">Learn More →</span>
+        </div>
+        <div class="svc-card" onclick="showSvc('roof-replacement')">
+          <span class="svc-num">02</span>
+          <div class="svc-icon-wrap">🏠</div>
+          <div class="svc-title">Roof Replacement</div>
+          <p class="svc-text">Complete tear-off, deck inspection, GAF shingle installation with ice & water shield. Built to survive New England winters.</p>
+          <span class="svc-link">Learn More →</span>
+        </div>
+        <div class="svc-card" onclick="showSvc('storm-damage')">
+          <span class="svc-num">03</span>
+          <div class="svc-icon-wrap">⚡</div>
+          <div class="svc-title">Storm Damage Repair</div>
+          <p class="svc-text">Nor'easters, hail, wind, fallen trees — we respond 24/7 with emergency tarping, documentation, and full restoration.</p>
+          <span class="svc-link">Learn More →</span>
+        </div>
+        <div class="svc-card" onclick="showSvc('insurance-claims')">
+          <span class="svc-num">04</span>
+          <div class="svc-icon-wrap">📋</div>
+          <div class="svc-title">Insurance Claims Help</div>
+          <p class="svc-text">We document every inch of damage, meet with adjusters, and fight to get you the full payout your policy covers.</p>
+          <span class="svc-link">Learn More →</span>
+        </div>
+        <div class="svc-card" onclick="showSvc('masonry')">
+          <span class="svc-num">05</span>
+          <div class="svc-icon-wrap">🧱</div>
+          <div class="svc-title">Masonry Services CT</div>
+          <p class="svc-text">Brick, block, stone, retaining walls, walkways, patios, stucco, and structural repairs. Expert masonry craftsmanship.</p>
+          <span class="svc-link">Learn More →</span>
+        </div>
+        <div class="svc-card" onclick="showSvc('chimney')">
+          <span class="svc-num">06</span>
+          <div class="svc-icon-wrap">🏚️</div>
+          <div class="svc-title">Chimney Repair CT</div>
+          <p class="svc-text">Crown repair, tuckpointing, flashing, waterproofing, and full chimney rebuilds. Stop leaks at the source.</p>
+          <span class="svc-link">Learn More →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-banner-wrap">
+    <div class="cta-banner">
+      <div>
+        <h2>Don't Wait —<br>Roof Damage <span>Gets Worse Fast</span></h2>
+        <p>One call. Free inspection. Licensed CT contractor on-site fast.</p>
+      </div>
+      <div class="cta-banner-btns">
+        <a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a>
+        <a onclick="show('contact')" class="btn-outline">Request Callback</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section class="section projects-section">
+    <div class="container">
+      <div class="projects-header">
+        <div>
+          <span class="label" style="color:var(--amber)">Our Work</span>
+          <h2 class="section-title" style="color:var(--white)">Recent Projects<br>Across Connecticut</h2>
+          <div class="rule"></div>
+        </div>
+        <a onclick="show('contact')" class="btn-outline">Start Your Project →</a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Card 1 – LARGE -->
+        <div class="proj-card">
+          <div class="proj-placeholder" style="background:linear-gradient(135deg,#1a2233 0%,#2a3a50 50%,#1a2233 100%);height:100%">
+            <div style="font-size:4rem;opacity:.15">🏠</div>
+            <div style="position:absolute;inset:0;background:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22100%22 height=%22100%22><rect width=%22100%22 height=%22100%22 fill=%22none%22/><path d=%22M0 40 L50 10 L100 40 L100 100 L0 100Z%22 fill=%22rgba(232,160,32,.06)%22/></svg>') center/cover"></div>
+          </div>
+          <div class="proj-overlay"></div>
+          <div class="proj-meta">
+            <span class="proj-cat">Full Roof Replacement</span>
+            <div class="proj-name">Residential Re-Roof — Stamford</div>
+            <div class="proj-loc">📍 Stamford, CT &nbsp;·&nbsp; GAF Timberline HDZ</div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="proj-card">
+          <div class="proj-placeholder" style="background:linear-gradient(135deg,#1f2b1a 0%,#2d4022 100%);height:100%">
+            <div style="font-size:3rem;opacity:.12">🧱</div>
+          </div>
+          <div class="proj-overlay"></div>
+          <div class="proj-meta">
+            <span class="proj-cat">Masonry</span>
+            <div class="proj-name">Stone Retaining Wall</div>
+            <div class="proj-loc">📍 Greenwich, CT</div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="proj-card">
+          <div class="proj-placeholder" style="background:linear-gradient(135deg,#2b1a1a 0%,#3d2020 100%);height:100%">
+            <div style="font-size:3rem;opacity:.12">⚡</div>
+          </div>
+          <div class="proj-overlay"></div>
+          <div class="proj-meta">
+            <span class="proj-cat">Storm Damage</span>
+            <div class="proj-name">Emergency Storm Repair</div>
+            <div class="proj-loc">📍 Norwalk, CT</div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="proj-card">
+          <div class="proj-placeholder" style="background:linear-gradient(135deg,#1a1f2b 0%,#202835 100%);height:100%">
+            <div style="font-size:3rem;opacity:.12">🏚️</div>
+          </div>
+          <div class="proj-overlay"></div>
+          <div class="proj-meta">
+            <span class="proj-cat">Chimney Repair</span>
+            <div class="proj-name">Full Chimney Rebuild</div>
+            <div class="proj-loc">📍 New Haven, CT</div>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="proj-card">
+          <div class="proj-placeholder" style="background:linear-gradient(135deg,#1a2b23 0%,#1e3028 100%);height:100%">
+            <div style="font-size:3rem;opacity:.12">🔨</div>
+          </div>
+          <div class="proj-overlay"></div>
+          <div class="proj-meta">
+            <span class="proj-cat">Roof Repair</span>
+            <div class="proj-name">Leak Diagnosis & Repair</div>
+            <div class="proj-loc">📍 Fairfield, CT</div>
+          </div>
+        </div>
+      </div>
+      <p class="proj-replace-note">📸 Project images coming soon — replace placeholder divs with your own photos using &lt;img&gt; tags inside each .proj-card</p>
+    </div>
+  </section>
+
+  <!-- STORM / INSURANCE SPLIT -->
+  <section class="split-section">
+    <div class="split-grid">
+      <div class="split-left">
+        <span class="label">Storm Specialists</span>
+        <h2 class="split-title">Hit By a Storm?<br><em>We Handle<br>Everything.</em></h2>
+        <div class="rule"></div>
+        <p style="color:rgba(255,255,255,.6);font-size:.9rem;line-height:1.75;max-width:420px;margin-bottom:1.5rem">Connecticut weather is brutal. When your roof takes a hit, GEGA responds fast — 24 hours a day, 7 days a week.</p>
+        <ul class="split-list">
+          <li>Same-day emergency response across all CT counties</li>
+          <li>Emergency tarping to stop further water damage</li>
+          <li>Professional damage documentation for insurance</li>
+          <li>Direct adjuster communication on your behalf</li>
+          <li>Full restoration from start to finish</li>
+        </ul>
+        <div style="margin-top:2rem">
+          <a href="tel:4752950611" class="btn-amber">📞 Call Now — 24/7</a>
+        </div>
+      </div>
+      <div class="split-right">
+        <span class="label">Insurance Claims</span>
+        <h2 class="section-title">We Fight For<br>Your Full Payout</h2>
+        <div class="rule"></div>
+        <p style="font-size:.92rem;line-height:1.8;color:#444;margin-bottom:1rem">Too many Connecticut homeowners accept lowball insurance settlements. GEGA knows exactly what adjusters look for — and how to document damage so you get every dollar you're owed.</p>
+        <ul class="split-list" style="background:transparent">
+          <li style="color:#333;border-bottom-color:rgba(0,0,0,.08)">Detailed written damage reports insurance carriers respect</li>
+          <li style="color:#333;border-bottom-color:rgba(0,0,0,.08)">Supplement claims for missed or underpaid line items</li>
+          <li style="color:#333;border-bottom-color:rgba(0,0,0,.08)">On-site adjuster meetings — we show them the full picture</li>
+          <li style="color:#333;border-bottom-color:rgba(0,0,0,.08)">No extra charge — claims help comes with the job</li>
+        </ul>
+        <div style="margin-top:2rem">
+          <a onclick="showSvc('insurance-claims')" class="btn-amber" style="cursor:pointer">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process-section">
+    <div class="container">
+      <span class="label">How It Works</span>
+      <h2 class="section-title" style="color:var(--white)">From First Call<br>to Final Nail</h2>
+      <div class="rule"></div>
+      <div class="process-row">
+        <div class="proc-step"><div class="proc-num">1</div><div class="proc-title">Free Inspection</div><p class="proc-text">We come to you — inspect your roof or masonry honestly, with zero pressure and zero cost.</p></div>
+        <div class="proc-step"><div class="proc-num">2</div><div class="proc-title">Detailed Estimate</div><p class="proc-text">Clear, itemized written estimate. You know exactly what you're getting and what it costs. No surprises.</p></div>
+        <div class="proc-step"><div class="proc-num">3</div><div class="proc-title">Expert Installation</div><p class="proc-text">Licensed CT crew using premium GAF materials. Clean worksite. Proper technique. Built to last.</p></div>
+        <div class="proc-step"><div class="proc-num">4</div><div class="proc-title">Final Walkthrough</div><p class="proc-text">We walk you through every detail before we leave. Your satisfaction is guaranteed before sign-off.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <span class="label">What CT Homeowners Say</span>
+      <h2 class="section-title">Real Reviews from Real<br>Connecticut Customers</h2>
+      <div class="rule"></div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <span class="testi-quote-mark">"</span>
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">Olgert and his team replaced our entire roof after last spring's storm. They handled our insurance company directly — we barely lifted a finger. Done in one day. Exceptional work.</p>
+          <div class="testi-author">Maria D.</div>
+          <div class="testi-city">Fairfield, CT</div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote-mark">"</span>
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">I had a leaking chimney that two other contractors couldn't fix. GEGA found the issue immediately, rebuilt the crown, repointed the bricks. Zero leaks since. These guys know their craft.</p>
+          <div class="testi-author">Robert K.</div>
+          <div class="testi-city">New Haven, CT</div>
+        </div>
+        <div class="testi-card">
+          <span class="testi-quote-mark">"</span>
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">Called GEGA at 9pm on a Sunday — tree limb through my roof. Olgert was there within the hour. Insurance claim handled, new roof installed within a week. True professionals.</p>
+          <div class="testi-author">Jennifer M.</div>
+          <div class="testi-city">Stamford, CT</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCY -->
+  <div class="emergency-strip">
+    <h2>🚨 Roofing Emergency in Connecticut?</h2>
+    <p>Water doesn't wait. Neither do we. Available around the clock, every single day.</p>
+    <a href="tel:4752950611" class="emergency-num">475-295-0611</a>
+    <a href="tel:4752950611" class="btn-amber" style="display:inline-flex">Call Now — We Answer 24/7</a>
+  </div>
+
+  <!-- SOCIAL -->
+  <section class="social-section">
+    <div class="container">
+      <span class="label" style="color:var(--amber)">Follow Our Work</span>
+      <h2 class="section-title" style="color:var(--white)">See GEGA in Action</h2>
+      <div class="rule"></div>
+      <div class="social-cards">
+        <a href="https://www.instagram.com/gegaconstruction/" target="_blank" class="sc ig">
+          <div class="sc-icon">📸</div>
+          <div><strong>@gegaconstruction</strong><span>Before & afters, CT project photos, roofing & masonry work across Connecticut</span></div>
+        </a>
+        <a href="https://www.facebook.com/olgert.gega/" target="_blank" class="sc fb">
+          <div class="sc-icon">👍</div>
+          <div><strong>GEGA on Facebook</strong><span>Customer reviews, project updates, and local CT roofing news</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS PREVIEW -->
+  <section class="section" style="background:var(--off)">
+    <div class="container">
+      <span class="label">Where We Work</span>
+      <h2 class="section-title">Serving All of Connecticut</h2>
+      <div class="rule"></div>
+      <div class="city-grid" style="margin-top:1.5rem">
+        <div class="city-tag">Stamford</div><div class="city-tag">Bridgeport</div><div class="city-tag">New Haven</div><div class="city-tag">Hartford</div><div class="city-tag">Waterbury</div>
+        <div class="city-tag">Norwalk</div><div class="city-tag">Danbury</div><div class="city-tag">Fairfield</div><div class="city-tag">Westport</div><div class="city-tag">Greenwich</div>
+        <div class="city-tag">Milford</div><div class="city-tag">West Haven</div><div class="city-tag">Manchester</div><div class="city-tag">New Britain</div><div class="city-tag">Bristol</div>
+      </div>
+      <div style="margin-top:2rem"><a onclick="show('areas')" class="btn-amber" style="cursor:pointer">View All Service Areas →</a></div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="cta-banner-wrap">
+    <div class="cta-banner">
+      <div>
+        <h2>Ready to Protect<br>Your <span>Connecticut Home?</span></h2>
+        <p>Free estimates · GAF Certified · A+ BBB · Licensed & Insured · No obligation</p>
+      </div>
+      <div class="cta-banner-btns">
+        <a href="tel:4752950611" class="btn-amber">📞 475-295-0611</a>
+        <a onclick="show('contact')" class="btn-outline" style="cursor:pointer">Get Free Estimate</a>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /home -->
+
+
+<!-- ═══════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════ -->
+<div class="page" id="page-about">
+  <section class="about-hero-section">
+    <div class="about-grid">
+      <div>
+        <span class="label">Our Story</span>
+        <h1 class="about-title">Built on<br><span>Hard Work</span><br>& Integrity.</h1>
+        <div class="rule"></div>
+        <p class="about-body">GEGA Masonry & Construction LLC isn't a franchise. We're a family-owned Connecticut roofing and masonry company built by a craftsman who puts his name on every single job.</p>
+        <p class="about-body">Founded by Olgert Gega, GEGA has grown through reputation alone — earning a GAF Certification, an A+ BBB rating, and the trust of hundreds of families across all of Connecticut.</p>
+        <div class="about-stats-row">
+          <div class="about-stat"><strong>A+</strong><span>BBB Rating</span></div>
+          <div class="about-stat"><strong>GAF</strong><span>Certified</span></div>
+          <div class="about-stat"><strong>500+</strong><span>Projects Done</span></div>
+          <div class="about-stat"><strong>24/7</strong><span>Emergency Ready</span></div>
+        </div>
+      </div>
+      <div class="owner-card">
+        <h3>Olgert Gega</h3>
+        <span class="role">Founder & Owner</span>
+        <p>Olgert started GEGA with a simple belief: Connecticut homeowners deserve a roofing and masonry contractor they can actually trust — one that doesn't rush through jobs, cut corners on materials, or disappear after cashing a check.</p>
+        <p>Every project Olgert takes on, he puts his name on it. That's not a saying. That's how this company operates every single day.</p>
+        <p>Specializing in storm damage and insurance claims, Olgert has helped hundreds of CT homeowners get the full coverage they're owed — and restored their roofs the right way.</p>
+        <a href="tel:4752950611" class="btn-amber" style="margin-top:.5rem">📞 Call Olgert Directly</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--off)">
+    <div class="container">
+      <div class="about-two-col">
+        <div>
+          <span class="label">Our Mission</span>
+          <h2 class="section-title">Why We Do<br>What We Do</h2>
+          <div class="rule"></div>
+          <p style="font-size:.95rem;line-height:1.8;color:#3a3a3a;margin-bottom:.9rem">Our mission is straightforward: deliver roofing and masonry work in Connecticut that we'd put on our own homes. Quality materials, skilled crews, straight talk with every homeowner.</p>
+          <p style="font-size:.95rem;line-height:1.8;color:#3a3a3a;margin-bottom:1.5rem">We specialize in storm damage and insurance claims because we've seen too many CT homeowners get underpaid. We level the playing field.</p>
+          <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:1rem">Why Homeowners Choose GEGA</h3>
+          <ul style="list-style:none;padding:0">
+            <li style="display:flex;gap:10px;margin-bottom:.7rem;font-size:.9rem;align-items:flex-start"><span style="color:var(--amber);font-weight:800;flex-shrink:0">✓</span> You talk to the owner directly — not a call center</li>
+            <li style="display:flex;gap:10px;margin-bottom:.7rem;font-size:.9rem;align-items:flex-start"><span style="color:var(--amber);font-weight:800;flex-shrink:0">✓</span> GAF Certified — top-tier materials, manufacturer-backed warranties</li>
+            <li style="display:flex;gap:10px;margin-bottom:.7rem;font-size:.9rem;align-items:flex-start"><span style="color:var(--amber);font-weight:800;flex-shrink:0">✓</span> We handle insurance claims from start to finish</li>
+            <li style="display:flex;gap:10px;margin-bottom:.7rem;font-size:.9rem;align-items:flex-start"><span style="color:var(--amber);font-weight:800;flex-shrink:0">✓</span> 24/7 emergency response — available every single night</li>
+            <li style="display:flex;gap:10px;margin-bottom:.7rem;font-size:.9rem;align-items:flex-start"><span style="color:var(--amber);font-weight:800;flex-shrink:0">✓</span> Fully licensed and insured in Connecticut</li>
+            <li style="display:flex;gap:10px;margin-bottom:.7rem;font-size:.9rem;align-items:flex-start"><span style="color:var(--amber);font-weight:800;flex-shrink:0">✓</span> A+ BBB Rating — earned, not bought</li>
+          </ul>
+          <div style="margin-top:1.5rem"><a href="tel:4752950611" class="btn-amber">📞 Free Estimate</a></div>
+        </div>
+        <div>
+          <span class="label">Certifications & Credentials</span>
+          <h2 class="section-title">Our<br>Credentials</h2>
+          <div class="rule"></div>
+          <div class="certs-row">
+            <div class="cert-card"><div class="ci">🏆</div><h4>GAF Certified</h4><p>Authorized to install GAF systems with manufacturer-backed warranties.</p></div>
+            <div class="cert-card"><div class="ci">⭐</div><h4>A+ BBB</h4><p>Highest rating from the Better Business Bureau. Zero unresolved complaints.</p></div>
+            <div class="cert-card"><div class="ci">🛡️</div><h4>CT Licensed</h4><p>State licensed contractor. Full legal protection on every job.</p></div>
+            <div class="cert-card"><div class="ci">💼</div><h4>Fully Insured</h4><p>Comprehensive liability and workers' comp. Your property is protected.</p></div>
+            <div class="cert-card"><div class="ci">👨‍👩‍👧</div><h4>Family-Owned</h4><p>Not a franchise. Every job carries our family name.</p></div>
+            <div class="cert-card"><div class="ci">📋</div><h4>Insurance Experts</h4><p>Experienced with all major CT insurance carriers.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-banner-wrap">
+    <div class="cta-banner">
+      <div><h2>Ready to Work with <span>Connecticut's Best?</span></h2><p>Honest assessment. No pressure. Just straight talk from a contractor you can trust.</p></div>
+      <div class="cta-banner-btns"><a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     SERVICES HUB
+═══════════════════════════════════════════════ -->
+<div class="page" id="page-services">
+  <section class="svc-hero">
+    <div class="svc-hero-inner">
+      <span class="label">Our Services</span>
+      <h1>CT Roofing &<br><em>Masonry Services</em></h1>
+      <p>GAF Certified contractor serving all of Connecticut. Click any service for full details, FAQs, and pricing guidance.</p>
+    </div>
+  </section>
+  <section class="section" style="background:var(--off)">
+    <div class="container">
+      <div class="services-grid">
+        <div class="svc-card" onclick="showSvc('roof-repair')"><span class="svc-num">01</span><div class="svc-icon-wrap">🔨</div><div class="svc-title">Roof Repair CT</div><p class="svc-text">Leaks, shingles, flashing, ice dams. Accurate diagnosis, quality repair.</p><span class="svc-link">Full Details →</span></div>
+        <div class="svc-card" onclick="showSvc('roof-replacement')"><span class="svc-num">02</span><div class="svc-icon-wrap">🏠</div><div class="svc-title">Roof Replacement CT</div><p class="svc-text">Complete tear-off and replacement with GAF shingles and full system installation.</p><span class="svc-link">Full Details →</span></div>
+        <div class="svc-card" onclick="showSvc('storm-damage')"><span class="svc-num">03</span><div class="svc-icon-wrap">⚡</div><div class="svc-title">Storm Damage CT</div><p class="svc-text">24/7 emergency storm response, tarping, documentation, full restoration.</p><span class="svc-link">Full Details →</span></div>
+        <div class="svc-card" onclick="showSvc('insurance-claims')"><span class="svc-num">04</span><div class="svc-icon-wrap">📋</div><div class="svc-title">Insurance Claims</div><p class="svc-text">We fight for your full insurance payout. Adjuster meetings, supplements, full advocacy.</p><span class="svc-link">Full Details →</span></div>
+        <div class="svc-card" onclick="showSvc('masonry')"><span class="svc-num">05</span><div class="svc-icon-wrap">🧱</div><div class="svc-title">Masonry CT</div><p class="svc-text">Brick, stone, block, walls, walkways, patios, stucco. Master masonry contractor.</p><span class="svc-link">Full Details →</span></div>
+        <div class="svc-card" onclick="showSvc('chimney')"><span class="svc-num">06</span><div class="svc-icon-wrap">🏚️</div><div class="svc-title">Chimney Repair CT</div><p class="svc-text">Crown, tuckpointing, flashing, waterproofing, full rebuilds. Stop chimney leaks.</p><span class="svc-link">Full Details →</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- SERVICE DETAIL (dynamic) -->
+<div class="page" id="page-svc-detail">
+  <section class="svc-hero">
+    <div class="svc-hero-inner">
+      <span class="label" id="sd-label">Service</span>
+      <h1 id="sd-h1">Title</h1>
+      <p id="sd-sub">Subtitle</p>
+    </div>
+  </section>
+  <div class="svc-body-wrap">
+    <div class="prose" id="sd-prose"></div>
+    <div class="sidebar-sticky">
+      <div class="sidebar-box">
+        <h3>Free Estimate</h3>
+        <a href="tel:4752950611" class="sidebar-phone">475-295-0611</a>
+        <p>Call Olgert directly for an honest, no-pressure estimate on your CT project.</p>
+        <a href="tel:4752950611" class="btn-amber" style="width:100%;justify-content:center;margin-bottom:.7rem">📞 Call Now</a>
+        <a onclick="show('contact')" class="btn-outline" style="width:100%;justify-content:center;cursor:pointer">Request Callback</a>
+        <div class="badge-row">
+          <span class="badge">GAF Certified</span>
+          <span class="badge">A+ BBB</span>
+          <span class="badge">Licensed & Insured</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICE AREAS -->
+<div class="page" id="page-areas">
+  <section class="svc-hero">
+    <div class="svc-hero-inner">
+      <span class="label">Where We Work</span>
+      <h1>Service Areas<br><em>Connecticut</em></h1>
+      <p>GEGA serves every county in Connecticut — from coastal Fairfield to the Berkshire foothills of Litchfield County.</p>
+    </div>
+  </section>
+  <section class="section areas-section">
+    <div class="container">
+      <p style="font-size:1rem;color:#3a3a3a;line-height:1.8;max-width:780px;margin-bottom:3rem">As a Connecticut-based family contractor, GEGA understands CT's climate challenges — nor'easters, ice dams, freeze-thaw cycles, humid summers. We build roofs and masonry that lasts in real New England conditions.</p>
+      <div class="county-block"><div class="county-title">Fairfield County</div><div class="city-grid"><div class="city-tag">Stamford</div><div class="city-tag">Bridgeport</div><div class="city-tag">Norwalk</div><div class="city-tag">Danbury</div><div class="city-tag">Fairfield</div><div class="city-tag">Westport</div><div class="city-tag">Greenwich</div><div class="city-tag">New Canaan</div><div class="city-tag">Wilton</div><div class="city-tag">Trumbull</div></div></div>
+      <div class="county-block"><div class="county-title">New Haven County</div><div class="city-grid"><div class="city-tag">New Haven</div><div class="city-tag">Waterbury</div><div class="city-tag">Milford</div><div class="city-tag">West Haven</div><div class="city-tag">Meriden</div><div class="city-tag">Hamden</div><div class="city-tag">Ansonia</div><div class="city-tag">Derby</div><div class="city-tag">Shelton</div><div class="city-tag">Orange</div></div></div>
+      <div class="county-block"><div class="county-title">Hartford County</div><div class="city-grid"><div class="city-tag">Hartford</div><div class="city-tag">New Britain</div><div class="city-tag">Bristol</div><div class="city-tag">Southington</div><div class="city-tag">Manchester</div><div class="city-tag">East Hartford</div><div class="city-tag">West Hartford</div><div class="city-tag">Enfield</div><div class="city-tag">Simsbury</div><div class="city-tag">Glastonbury</div></div></div>
+      <div class="county-block"><div class="county-title">New London, Tolland & Windham County</div><div class="city-grid"><div class="city-tag">New London</div><div class="city-tag">Norwich</div><div class="city-tag">Groton</div><div class="city-tag">Willimantic</div><div class="city-tag">Rockville</div><div class="city-tag">Putnam</div><div class="city-tag">Plainfield</div><div class="city-tag">Windham</div><div class="city-tag">Stonington</div><div class="city-tag">Montville</div></div></div>
+      <div style="background:var(--amber-pale);padding:2.5rem;border-radius:4px;border-left:4px solid var(--amber);margin-top:2rem">
+        <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;font-weight:900;text-transform:uppercase;margin-bottom:.6rem">Don't See Your Town? Call Us.</h3>
+        <p style="font-size:.9rem;color:#3a3a3a;line-height:1.7;max-width:650px;margin-bottom:1.2rem">We service all of Connecticut. If your city isn't listed, call us anyway — we likely cover your area for roofing, masonry, storm damage, and chimney work.</p>
+        <a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT -->
+<div class="page" id="page-contact">
+  <section class="svc-hero">
+    <div class="svc-hero-inner">
+      <span class="label">Get In Touch</span>
+      <h1>Let's Talk About<br><em>Your Project</em></h1>
+      <p>Free estimates. Fast response. Honest advice from a licensed CT roofing & masonry contractor.</p>
+    </div>
+  </section>
+  <div class="emergency-strip" style="padding:1.8rem;text-align:left">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;max-width:1280px;margin:0 auto;padding:0 1.2rem">
+      <p style="margin:0;font-size:1rem">🚨 <strong>ROOFING EMERGENCY?</strong> Skip the form — call us right now. 24/7.</p>
+      <a href="tel:4752950611" style="font-family:'Barlow Condensed',sans-serif;font-size:1.4rem;font-weight:900;color:var(--white);text-decoration:none;letter-spacing:.05em">475-295-0611 →</a>
+    </div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h2>Contact<br><span>Information</span></h2>
+      <div class="rule"></div>
+      <div class="contact-detail"><div class="cd-icon">📞</div><div><span class="cd-label">Phone (Call or Text)</span><div class="cd-value"><a href="tel:4752950611">475-295-0611</a></div></div></div>
+      <div class="contact-detail"><div class="cd-icon">📍</div><div><span class="cd-label">Service Area</span><div class="cd-value">All of Connecticut (CT)</div></div></div>
+      <div class="contact-detail"><div class="cd-icon">🕐</div><div><span class="cd-label">Hours</span><div class="cd-value">Mon–Sat: 7AM–7PM<br><span style="color:var(--red);font-size:.9rem;font-weight:700">Emergency: 24/7</span></div></div></div>
+      <div class="contact-detail"><div class="cd-icon">📸</div><div><span class="cd-label">Instagram</span><div class="cd-value"><a href="https://www.instagram.com/gegaconstruction/" target="_blank">@gegaconstruction</a></div></div></div>
+      <div class="contact-detail"><div class="cd-icon">👍</div><div><span class="cd-label">Facebook</span><div class="cd-value"><a href="https://www.facebook.com/olgert.gega/" target="_blank">GEGA on Facebook</a></div></div></div>
+      <div style="background:var(--amber-pale);padding:1.8rem;border-radius:4px;border-left:3px solid var(--amber);margin-top:1rem">
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;font-weight:900;text-transform:uppercase;margin-bottom:.8rem">Why Call GEGA?</h4>
+        <ul style="list-style:none;padding:0">
+          <li style="display:flex;gap:8px;margin-bottom:.5rem;font-size:.85rem"><span style="color:var(--amber);font-weight:800">✓</span> Talk directly to owner Olgert Gega</li>
+          <li style="display:flex;gap:8px;margin-bottom:.5rem;font-size:.85rem"><span style="color:var(--amber);font-weight:800">✓</span> Free, no-obligation estimate</li>
+          <li style="display:flex;gap:8px;margin-bottom:.5rem;font-size:.85rem"><span style="color:var(--amber);font-weight:800">✓</span> GAF Certified & A+ BBB rated</li>
+          <li style="display:flex;gap:8px;margin-bottom:.5rem;font-size:.85rem"><span style="color:var(--amber);font-weight:800">✓</span> Insurance claims assistance included</li>
+          <li style="display:flex;gap:8px;font-size:.85rem"><span style="color:var(--amber);font-weight:800">✓</span> 24/7 emergency line</li>
+        </ul>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h2>Request a Free Estimate</h2>
+      <div class="rule"></div>
+      <p style="color:#666;margin-bottom:1.5rem;font-size:.88rem">Fill out the form and we'll contact you within 24 hours. For faster service, call <a href="tel:4752950611" style="color:var(--amber);font-weight:700">475-295-0611</a>.</p>
+      <form onsubmit="handleForm(event)">
+        <div class="f-row">
+          <div class="f-group"><label>Full Name *</label><input type="text" placeholder="Your name" required></div>
+          <div class="f-group"><label>Phone *</label><input type="tel" placeholder="(xxx) xxx-xxxx" required></div>
+        </div>
+        <div class="f-group"><label>Email</label><input type="email" placeholder="your@email.com"></div>
+        <div class="f-group"><label>City / Town in CT *</label><input type="text" placeholder="e.g. Stamford, CT" required></div>
+        <div class="f-group">
+          <label>Service Needed *</label>
+          <select required>
+            <option value="">Select a service...</option>
+            <option>Roof Repair</option>
+            <option>Roof Replacement</option>
+            <option>Storm Damage / Emergency</option>
+            <option>Insurance Claim Assistance</option>
+            <option>Masonry Services</option>
+            <option>Chimney Repair</option>
+            <option>Not Sure — Need Inspection</option>
+          </select>
+        </div>
+        <div class="f-group"><label>Describe Your Project</label><textarea placeholder="What's going on? Leaks, storm damage, masonry repair..."></textarea></div>
+        <button type="submit" class="btn-amber" style="width:100%;justify-content:center;font-size:1rem;padding:1rem">Submit — We'll Call You Back →</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo"><img src="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAE9AbIDASIAAhEBAxEB/8QAHQABAAICAwEBAAAAAAAAAAAAAAUGBwgDBAkBAv/EAE0QAAEDAwIDBAUHCQYEBQUBAAEAAgMEBQYHERIhMQgTQVEUImFxgRUjMkJSkdEWF1NXYpShscEkM3KCkuElNkNzNDiys8I3RGN0g4T/xAAbAQEAAgMBAQAAAAAAAAAAAAAABQYCAwQBB//EADQRAQABAwIDBAkEAgMBAAAAAAABAgMEBRESITEGQVFhEyIycYGRodHhFCNCwSTwM1Kxcv/aAAwDAQACEQMRAD8A0yREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERARF9AJIAQc9to6m4XCChooHz1NRII4omN3c9xOwAHnusia0aM5XpbTWmpvsTZKe4wB3exDdsUu27onH7Q/itmexHoWLJSw6jZXSb3KZu9qppW/+HYR/ekH658PIe9bH6k4XZM+w+txm/wBOJaWqZ6rwBxwvH0ZGnwcD+Hig8i0Vz1h08vemma1eOXmMnu3F1NUAepURE+q9v9R4FUxAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEXap4WsfFJVRyCnefpDluPHZW8YXR1MDJ6OveWPG7SW7jZSGJpeRmRPoY3mO7fm5cjMtY+3pJ2iVGX0K2T4PXt37meGT37hVmqppaWofBOwskYdiCsMrT8nE2m9RMMrGVZv/wDHVu7kFkuM9EyrgpnyxP32LefT2Lo1EEsDuGWJ8Z8nDZZNwb/lml/zf+oqE1PaN6E7c/X/AKKczdBtWdPpy6Kp32idvfsjsfVK7mXOPVT3zz9ykDqtluxjoc/Nb2zM8kpXfk7QS/MRvbyq5h4f4W+Pt5LHvZw0juOqubRUfBLBZaRwkuFUBya3f6DT9p3+69NMds1tx6x0lmtFJHSUNHE2KGJg2DWgKrJl3D3VPB9SOKNvuDWj+QVbwLP8VzgXA41dYq35PqXU1QG8i1w8R5tPgfFa4dt3XT5JpZ9OMTrNq+ZvDdaqJ3OFh/6IP2j4+Q5eK1c0O1NvOl+cU9+tznS0ziI62lJ9WeLfmPf5HzQeg/aQ0kt2quES0XCyG9UjTJbqkj6L9voH9l3ReZWRWe42C9VVnu1LJS11JKYponjYtcF624LlNmzPFaDI7DVtqqGsiD2OB5tPi1w8HA8iFgTtnaGszazvzXG6UDIaCImohjHOshA/9bfDz6eSDz+AJIAG+6kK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qmZ809bt0W6eGiNoERFqZiIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIgIiICIiAiIg+g7LmpKuopJhNTyvjeOhaVwIsqa6qJ3pnaXkxFUbSu9kzR2zYrlHv4d4wfzCt1FW0tbF3lNMyVvsPRYbBXPR1tTRyiSmmfG4eIKtGn9qsixtTkevH1/KFy9EtXfWterP0ZLvWNW64hz+7EE5/wCowdfePFRNswmKOYvrp+9YDyawbb+9cNkzT6MVzj//AKs/qFMXPK7XSQh0MnpMjhuGs/qfBTvHomV/lVbRMde75x3o3h1Oz+xG/Pv/AD3JimpqejgEcEUcMY8GjYKIvGU2+gBZG70iUfVZ0HxVJvOSXG5Oc10ndQ+EbDsPj5qG3Ubndq9o9Hh07R4z/UOvG0PeePInefD8pi85FcbmSySQxwn/AKbOQ+PmoclfEVQv5F2/Xx3at5809btUWqeGiNoERFpbBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREH3dN18RAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREBERAREQEREH/2Q==" alt="GEGA Logo"></div>
+      <p class="footer-desc">GAF Certified roofing & masonry contractor serving all of Connecticut. Family-owned, A+ BBB rated, fully licensed & insured. 24/7 emergency response.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/gegaconstruction/" target="_blank" class="footer-social">📸</a>
+        <a href="https://www.facebook.com/olgert.gega/" target="_blank" class="footer-social">👍</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a onclick="showSvc('roof-repair')">Roof Repair CT</a>
+      <a onclick="showSvc('roof-replacement')">Roof Replacement</a>
+      <a onclick="showSvc('storm-damage')">Storm Damage</a>
+      <a onclick="showSvc('insurance-claims')">Insurance Claims</a>
+      <a onclick="showSvc('masonry')">Masonry CT</a>
+      <a onclick="showSvc('chimney')">Chimney Repair</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a onclick="show('home')">Home</a>
+      <a onclick="show('about')">About Us</a>
+      <a onclick="show('areas')">Service Areas</a>
+      <a onclick="show('contact')">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:4752950611" class="footer-phone">475-295-0611</a>
+      <a style="cursor:default;pointer-events:none">Connecticut, CT</a>
+      <a style="cursor:default;pointer-events:none">Mon–Sat: 7AM–7PM</a>
+      <a style="color:var(--red)!important;cursor:default;pointer-events:none;font-weight:700">Emergency: 24/7</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 GEGA Masonry & Construction LLC. All rights reserved. | Connecticut Roofing & Masonry Contractor</p>
+    <div class="footer-badges-row">
+      <span class="fb-badge">GAF Certified</span>
+      <span class="fb-badge">A+ BBB</span>
+      <span class="fb-badge">Licensed & Insured</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── NAVIGATION ──
+function show(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const el=document.getElementById('page-'+id);
+  if(el){el.classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+  closeNav();
+}
+function closeNav(){
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.getElementById('burger').classList.remove('open');
+}
+function toggleNav(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+  document.getElementById('burger').classList.toggle('open');
+}
+
+// ── FAQ ──
+function toggleFaq(btn){
+  const item=btn.closest('.faq-item');
+  const open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>{
+    i.classList.remove('open');
+    i.querySelector('.faq-ans').style.maxHeight='0';
+  });
+  if(!open){
+    item.classList.add('open');
+    item.querySelector('.faq-ans').style.maxHeight=item.querySelector('.faq-ans').scrollHeight+'px';
+  }
+}
+
+// ── FORMS ──
+function submitForm(btn){
+  btn.textContent='✓ Sent! We\'ll call you soon.';
+  btn.style.background='#27ae60';btn.disabled=true;
+}
+function handleForm(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('button');
+  btn.textContent='✓ Request Sent — We\'ll Call You!';
+  btn.style.background='#27ae60';btn.disabled=true;
+}
+
+// ── SERVICE PAGES ──
+const svcData = {
+  'roof-repair':{
+    label:'Roof Repair',
+    h1:'Roof Repair in <em>Connecticut</em>',
+    sub:'Fast, accurate CT roof repair — leaks, shingles, flashing, ice dams. GEGA finds the real source and fixes it right. Call 475-295-0611.',
+    prose:`<h2>Expert Roof Repair Across Connecticut</h2>
+<p>When your roof is leaking or damaged, every hour counts. Water infiltration damages insulation, drywall, wood framing, and personal property — and it compounds fast. GEGA Masonry & Construction LLC provides prompt, professional <strong>roof repair services across Connecticut</strong>, from Fairfield County to Hartford to New Haven.</p>
+<p>As a <strong>GAF Certified roofing contractor in CT</strong>, we diagnose correctly and fix permanently — no temporary patches, no guesswork. We're the honest roofing contractor Connecticut homeowners rely on.</p>
+<h2>Common Roof Repairs in Connecticut</h2>
+<ul>
+<li><strong>Roof leaks</strong> — finding the true source and stopping them for good</li>
+<li><strong>Missing or damaged shingles</strong> — wind, hail, aging</li>
+<li><strong>Flashing repair</strong> — around chimneys, skylights, and vents</li>
+<li><strong>Ice dam damage</strong> — a CT winter staple that destroys eaves</li>
+<li><strong>Soffit and fascia damage</strong> — keeping water and pests out</li>
+<li><strong>Ventilation issues</strong> — improper airflow causes premature shingle failure</li>
+</ul>
+<h2>Repair vs. Replacement — The Honest Answer</h2>
+<p>GEGA will always give you the straight answer: if your roof is under 15–20 years old with isolated damage, repair is typically the right call. We'll never push a full replacement when repairs make more sense. That's how we've built our reputation in Connecticut.</p>
+<div class="inline-cta"><h3>Ready to Fix Your CT Roof?</h3><p>GAF Certified · A+ BBB · Licensed & Insured · Free Estimate</p><a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a></div>
+<div class="faq-section"><h2>FAQ — Roof Repair CT</h2><div class="faq-list">
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How do I know if I need repair or full replacement?<span class="faq-icon">+</span></button><div class="faq-ans"><p>If your roof is under 15–20 years old and damage is isolated, repair is usually right. If widespread failure or structural damage exists, replacement is more cost-effective. GEGA gives you the honest answer after a free inspection.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How quickly can GEGA respond in Connecticut?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Non-emergency repairs are typically scheduled within days. For emergencies — active leaks, holes — we respond 24/7 and are often on-site the same day. Call 475-295-0611.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Can insurance cover my CT roof repair?<span class="faq-icon">+</span></button><div class="faq-ans"><p>If damage was caused by a covered event (storm, wind, hail), your homeowner's insurance typically covers it. GEGA assists CT homeowners with full insurance claims documentation and adjuster meetings.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you warranty your repair work?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Yes — all GEGA repairs include a workmanship warranty. GAF material warranties also apply on qualifying work. We explain all warranty details before work begins.</p></div></div>
+</div></div>`
+  },
+  'roof-replacement':{
+    label:'Roof Replacement',
+    h1:'Roof Replacement in <em>Connecticut</em>',
+    sub:'Full tear-off and GAF shingle replacement by a certified CT roofing contractor. Manufacturer-backed warranties. Call 475-295-0611.',
+    prose:`<h2>Complete Roof Replacement in Connecticut</h2>
+<p>GEGA Masonry & Construction LLC installs premium GAF roofing systems across all of Connecticut — every project backed by workmanship and manufacturer warranties. We do proper tear-offs, not overlays.</p>
+<p>Every GEGA replacement: full tear-off, deck inspection & repair, ice & water shield, synthetic underlayment, proper ventilation, GAF shingles, new flashing at all penetrations, complete cleanup, final walkthrough.</p>
+<h2>Why GAF Shingles for Your CT Roof?</h2>
+<p>As a <strong>GAF Certified roofing contractor in CT</strong>, we install GAF systems exclusively. GAF shingles offer superior algae resistance (critical in CT's humid climate), up to 130mph wind resistance, and warranty options unavailable from non-certified contractors.</p>
+<h2>Why We Don't Do Overlay Jobs</h2>
+<p>Overlaying new shingles over old reduces warranty coverage, hides underlying deck damage, and shortens the life of your new roof. A proper tear-off is the only way to do it right — and GEGA always does it right.</p>
+<div class="inline-cta"><h3>Get Your Free CT Roof Replacement Estimate</h3><p>Honest, itemized quote. No hidden costs. GAF Certified contractor.</p><a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a></div>
+<div class="faq-section"><h2>FAQ — Roof Replacement CT</h2><div class="faq-list">
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How long does a CT roof replacement take?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Most single-family homes are completed in one to two days. We work efficiently to minimize disruption to your home and daily life.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What warranty comes with a GEGA replacement?<span class="faq-icon">+</span></button><div class="faq-ans"><p>All replacements include a workmanship warranty. As a GAF Certified Contractor, we can offer System Plus and Golden Pledge warranty options on qualifying GAF systems.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How much does roof replacement cost in Connecticut?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Cost varies based on home size, pitch, materials, and existing conditions. GEGA provides a free, detailed, itemized estimate with no hidden fees. Call 475-295-0611 to schedule.</p></div></div>
+</div></div>`
+  },
+  'storm-damage':{
+    label:'Storm Damage Repair',
+    h1:'Storm Damage Repair<br><em>Connecticut — 24/7</em>',
+    sub:'GEGA responds 24/7 to storm damage across CT. Emergency tarping, insurance documentation, full restoration. Call 475-295-0611.',
+    prose:`<h2>Storm Damage Roof Repair — 24/7 Connecticut Response</h2>
+<p>Connecticut storms don't give warnings. Nor'easters, high winds, hail, and fallen trees can compromise your roof in minutes. GEGA provides <strong>24/7 emergency storm damage response across all of Connecticut</strong> — we assess, tarp, document, and restore.</p>
+<h2>Types of Storm Damage We Handle in CT</h2>
+<ul>
+<li><strong>Wind damage</strong> — lifted, cracked, or torn-off shingles</li>
+<li><strong>Hail damage</strong> — impact bruising, granule loss</li>
+<li><strong>Fallen tree/branch damage</strong> — punctures and structural damage</li>
+<li><strong>Ice dam damage</strong> — destroys eaves and causes interior leaks</li>
+<li><strong>Gutter damage</strong> — crushed or detached from ice and debris</li>
+</ul>
+<h2>Emergency Tarping — Stop Damage Now</h2>
+<p>Before permanent repairs begin, emergency tarping prevents further water intrusion into your CT home. GEGA provides fast emergency tarping 24 hours a day. Call <strong>475-295-0611</strong> right now if you have an active roof emergency.</p>
+<h2>Insurance Documentation That Gets You Paid</h2>
+<p>GEGA photographs every inch of damage, writes detailed reports, and meets with your adjuster on-site. We know exactly what insurers look for — and we document it thoroughly so nothing gets missed or underpaid.</p>
+<div class="inline-cta" style="background:var(--red)"><h3>🚨 Roof Emergency? Call Now.</h3><p style="color:rgba(255,255,255,.7)">We respond 24/7 across all of Connecticut. Water damage compounds fast — don't wait.</p><a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a></div>
+<div class="faq-section"><h2>FAQ — Storm Damage CT</h2><div class="faq-list">
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What should I do right after storm damage?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Keep your family safe. Call GEGA at 475-295-0611 for emergency assessment and tarping. Take ground-level photos if safe. Then contact your insurance company to open a claim — GEGA will help you through that process.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Does CT homeowner's insurance cover storm roof damage?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Yes in most cases. Wind, hail, falling trees, and sudden storm damage are typically covered. Flood damage requires separate coverage. GEGA will help you understand what's claimable and document accordingly.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What if my insurance estimate seems too low?<span class="faq-icon">+</span></button><div class="faq-ans"><p>This is common. GEGA advocates for homeowners — we provide supplemental documentation, meet with adjusters, and make sure your settlement reflects the true cost of proper repair in Connecticut.</p></div></div>
+</div></div>`
+  },
+  'insurance-claims':{
+    label:'Insurance Claims',
+    h1:'Insurance Claims<br><em>Assistance for CT Homeowners</em>',
+    sub:'GEGA fights for your full insurance payout. Documentation, adjuster meetings, supplement claims. Call 475-295-0611.',
+    prose:`<h2>Roofing Insurance Claims Assistance in Connecticut</h2>
+<p>If your Connecticut roof has been damaged by storm, hail, wind, or fallen tree, your homeowner's insurance should cover it. But too many CT homeowners accept initial settlements that don't reflect the true restoration cost. GEGA levels the playing field.</p>
+<h2>How GEGA Helps With Your CT Insurance Claim</h2>
+<ul>
+<li>Free damage inspection and professional documentation</li>
+<li>Detailed written damage reports insurance adjusters respect</li>
+<li>On-site adjuster meeting representation</li>
+<li>Accurate, code-compliant repair scope preparation</li>
+<li>Supplement claims for missed or underpaid line items</li>
+<li>Direct insurance company communication on your behalf</li>
+</ul>
+<h2>Why CT Homeowners Get Underpaid — And How We Fight Back</h2>
+<p>Insurance adjusters routinely attribute damage to "pre-existing conditions," omit line items, miss code upgrade requirements, and lowball material pricing. GEGA knows every one of these tactics. We document damage with the precision insurance companies respect — and we fight every line item.</p>
+<h2>No Extra Charge</h2>
+<p>Our insurance claims assistance is part of our service. We help you because we want to do the restoration work — and we want to get you the payout that covers doing it right.</p>
+<div class="inline-cta"><h3>Don't Face Your Insurance Company Alone</h3><p>Call GEGA before you call your insurance company. We'll document damage properly from day one.</p><a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a></div>
+<div class="faq-section"><h2>FAQ — Insurance Claims CT</h2><div class="faq-list">
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What roof damage does CT insurance typically cover?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Standard CT policies cover sudden, accidental damage from windstorms, hail, falling objects, fire, and similar events. Gradual wear and flooding are typically excluded. GEGA will review your damage and advise what's claimable.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What if my claim is denied?<span class="faq-icon">+</span></button><div class="faq-ans"><p>A denial isn't always final. GEGA can help you prepare documentation to support an appeal, or recommend a licensed CT public adjuster. We've helped homeowners successfully overturn initial denials.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How do I start a roofing insurance claim in Connecticut?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Start by calling GEGA at 475-295-0611. We'll inspect and document the damage before you contact your insurer — giving you professional documentation from day one, which makes the entire claims process faster and more successful.</p></div></div>
+</div></div>`
+  },
+  'masonry':{
+    label:'Masonry Services',
+    h1:'Masonry Services in <em>Connecticut</em>',
+    sub:'Expert masonry contractor in CT. Brick, stone, retaining walls, walkways, patios, stucco, and structural repairs. Call 475-295-0611.',
+    prose:`<h2>Professional Masonry Services Across Connecticut</h2>
+<p>GEGA Masonry & Construction LLC brings deep expertise in masonry across residential and commercial properties throughout Connecticut. We work with brick, concrete block, natural stone, bluestone, granite, and stucco — from small repairs to major structural work.</p>
+<h2>Masonry Services in CT</h2>
+<ul>
+<li><strong>Tuckpointing & brick repair</strong> — restoring failing mortar joints before they cause water damage</li>
+<li><strong>Retaining walls</strong> — block, natural stone, and brick construction and repair</li>
+<li><strong>Walkways & pathways</strong> — pavers, bluestone, brick, and flagstone</li>
+<li><strong>Patio construction</strong> — custom outdoor living in natural stone and pavers</li>
+<li><strong>Steps and stoops</strong> — new construction and restoration of entry steps</li>
+<li><strong>Foundation repair</strong> — crack repair, parging, and waterproof coatings</li>
+<li><strong>Stucco and parging</strong> — application and restoration</li>
+</ul>
+<h2>Why CT Homes Need Masonry Maintenance</h2>
+<p>Connecticut's freeze-thaw cycles are relentless. Water enters mortar joints, freezes, expands, and pops the mortar loose — a process called spalling. Left unaddressed, it leads to brick movement, water infiltration, and structural failure. Regular inspection and targeted tuckpointing by a qualified <strong>CT masonry contractor</strong> is the most cost-effective protection.</p>
+<div class="inline-cta"><h3>Free Masonry Estimate — All of Connecticut</h3><p>Retaining walls, tuckpointing, patios, foundation repair — GEGA does it right.</p><a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a></div>
+<div class="faq-section"><h2>FAQ — Masonry CT</h2><div class="faq-list">
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What is tuckpointing and does my CT home need it?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Tuckpointing removes deteriorated mortar and replaces it with fresh mortar. Signs you need it: white powder (efflorescence), crumbling mortar joints, or cracks between bricks. Catching it early is far cheaper than brick repair or replacement.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you repair masonry foundations in Connecticut?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Yes — GEGA handles masonry foundation crack repair, parging, and waterproof coatings. Horizontal cracks, stair-step cracking, or bowing in masonry walls should be assessed immediately by a professional.</p></div></div>
+</div></div>`
+  },
+  'chimney':{
+    label:'Chimney Repair',
+    h1:'Chimney Repair in <em>Connecticut</em>',
+    sub:'Expert chimney repair — crown, tuckpointing, flashing, waterproofing, full rebuilds. CT licensed masonry contractor. Call 475-295-0611.',
+    prose:`<h2>Expert Chimney Repair Services in Connecticut</h2>
+<p>Your chimney faces 365 days a year of ice, rain, snow, UV, and freeze-thaw cycles. GEGA provides comprehensive <strong>chimney repair services across all of Connecticut</strong> — from minor crown repairs to full rebuilds. A leaking or deteriorating chimney causes serious water damage, fire hazards, and structural issues. Don't ignore it.</p>
+<h2>Chimney Services We Provide in CT</h2>
+<ul>
+<li><strong>Chimney tuckpointing</strong> — removing and replacing deteriorated mortar joints</li>
+<li><strong>Crown repair & replacement</strong> — protecting the chimney top from water entry</li>
+<li><strong>Flashing repair & replacement</strong> — the #1 cause of chimney leaks in CT homes</li>
+<li><strong>Chimney waterproofing</strong> — professional-grade sealant application</li>
+<li><strong>Spalling brick repair</strong> — replacing bricks damaged by freeze-thaw</li>
+<li><strong>Partial and full chimney rebuilds</strong></li>
+<li><strong>Chimney cap installation</strong> — keeping water, animals, and debris out</li>
+</ul>
+<h2>Chimney Flashing — CT's Biggest Chimney Problem</h2>
+<p>Flashing failure causes more chimney leaks in Connecticut than anything else. Proper step flashing and counter flashing form a watertight barrier — but over time, thermal expansion, CT storms, and improper original installation cause failure. GEGA installs flashing correctly, using proper step-flash methodology and durable materials that last.</p>
+<h2>Finding the Real Source of Chimney Leaks</h2>
+<p>Many CT homeowners have had their chimneys "repaired" multiple times without solving the root problem. GEGA diagnoses the actual failure point and explains it to you clearly before any work begins. We don't patch symptoms — we fix causes.</p>
+<div class="inline-cta"><h3>Free Chimney Inspection — Connecticut</h3><p>Don't let a failing chimney damage your home. GEGA serves all CT counties.</p><a href="tel:4752950611" class="btn-amber">📞 Call 475-295-0611</a></div>
+<div class="faq-section"><h2>FAQ — Chimney Repair CT</h2><div class="faq-list">
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Signs my Connecticut chimney needs repair?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Water stains near the fireplace, crumbling mortar, white staining (efflorescence), rusted or missing chimney cap, cracked crown, or spalling bricks. If you see any of these, call GEGA for a free inspection.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Is chimney damage covered by CT homeowner's insurance?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Damage from covered storm events typically is. Gradual deterioration generally isn't. GEGA can help document storm-related chimney damage for insurance claims purposes.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How often should my CT chimney be inspected?<span class="faq-icon">+</span></button><div class="faq-ans"><p>Annual inspections are recommended — CT's freeze-thaw cycles cause progressive mortar deterioration. Spring, after winter damage has set, is ideal. Early tuckpointing is far cheaper than a full rebuild.</p></div></div>
+</div></div>`
+  }
+};
+
+function showSvc(id){
+  const d=svcData[id];
+  if(!d)return;
+  document.getElementById('sd-label').textContent=d.label;
+  document.getElementById('sd-h1').innerHTML=d.h1;
+  document.getElementById('sd-sub').textContent=d.sub;
+  document.getElementById('sd-prose').innerHTML=d.prose;
+  show('svc-detail');
+  closeNav();
+}
+</script>
+</body>
+</html>
